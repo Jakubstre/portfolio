@@ -31,7 +31,7 @@ const translations = {
     continueReading: "Continue Reading",
 
     newestWorkTitle: "* Newest Work",
-    newestWorkDescription: "→ Newest projects include Na Skle Maľované, an ongoing official promotional campaign for an upcoming musical production and a Christmas campaign concept developed and completed within one day for Upratovanie Liptov.",
+    newestWorkDescription: "→ Newest projects include Na Skle Maľované, official promotional campaign for an upcoming musical production and a Christmas campaign concept developed and completed within one day for Upratovanie Liptov.",
 	  
 	     kampanHeadline: "* Christmas Campaign Development & Social Media Design",
     kampanP: "A Christmas campaign concept for Upratovanie Liptov, built around the idea that not everything has to be done personally.",
@@ -186,7 +186,7 @@ const translations = {
     continueReading: "Čítať Ďalej",
 
     newestWorkTitle: "* Najnovšia tvorba",
-    newestWorkDescription: "→ Medzi najnovšie projekty patrí Na Skle Maľované, prebiehajúca oficiálna propagačná kampaň pre pripravovanú muzikálovú produkciu a koncept vianočnej kampane vyvinutý a dokončený v priebehu jedného dňa pre Upratovanie Liptov.",
+    newestWorkDescription: "→ Medzi najnovšie projekty patrí Na Skle Maľované, oficiálna propagačná kampaň pre pripravovanú muzikálovú produkciu a koncept vianočnej kampane vyvinutý a dokončený v priebehu jedného dňa pre Upratovanie Liptov.",
 
 	  
 	     kampanHeadline: "* Tvorba Vianočnej Kampane & Dizajn pre Sociálne Siete",

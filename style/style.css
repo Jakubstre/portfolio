@@ -181,7 +181,7 @@ body.menu-open {
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  transform: translateZ(22px) scale(0.94);
+  transform: translateZ(22px) scale(0.97);
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(2px) saturate(180%);
@@ -254,6 +254,7 @@ body.menu-open {
 .milestones {
   margin-top: 60px;
   margin-bottom: 60px;
+
 }
 .milestones-header {
   margin-bottom: 55px;
@@ -272,7 +273,7 @@ body.menu-open {
 .milestones-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 50px;
+  gap: 20px;
 }
 .milestone-card {
   padding: 40px;
@@ -482,10 +483,7 @@ body.menu-open {
   display: flex;
   align-items: center;
   padding: 8px 12px;
-  background: rgba(255, 255, 255, 0.68);
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: white;
   border-radius: 11px;
 }
 .work-software img {
@@ -503,10 +501,7 @@ body.menu-open {
   display: flex;
   align-items: center;
   padding: 8px 12px;
-  background: rgba(255, 255, 255, 0.68);
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: white;
   border-radius: 11px;
 }
 .work-software-newest img {
@@ -527,10 +522,7 @@ body.menu-open {
   min-width: 55px;
   padding: 7px 9px;
   color: blue;
-  background: rgba(255, 255, 255, 0.68);
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: white;
   border-radius: 11px;
 }
 .work-date span {
@@ -662,7 +654,7 @@ body.menu-open {
   transition: transform 0.3s ease, color 0.3s ease;
 }
 .language-toggle:hover svg {
-  transform: rotate(90deg);
+  transform: scale(0.97);
 }
 .right {
   display: flex;
@@ -774,7 +766,7 @@ body.menu-open .arrow {
   transition: transform 0.3s ease;
 }
 .search-icon:hover {
-  transform: rotate(90deg);
+  transform: scale(0.97);
 }
 .menu-overlay {
   position: fixed;
@@ -1643,7 +1635,7 @@ hr {
   margin-bottom: 2%;
 }
 .arrow:hover {
-  transform: translateX(-8px);
+  transform: scale(0.97);
 	
 }
 .arrow.open {
@@ -2204,6 +2196,7 @@ hr {
 .footer-buttons img {
   width: 20px;
   margin-right: 10px;
+	display: none;
 }
 .footer-buttons a {
   display: inline-flex;
