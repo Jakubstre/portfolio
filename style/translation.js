@@ -186,10 +186,10 @@ const translations = {
     continueReading: "Čítať Ďalej",
 
     newestWorkTitle: " Najnovšia tvorba",
-    newestWorkDescription: "Najnovším projektom je digitálne svadobné oznámenie pre Martina a Katku. Spája grafický dizajn, typografiu a responzívny vývoj HTML e-mailu do ucelenej, personalizovanej pozvánky.",
+    newestWorkDescription: "Najnovším projektom je digitálna svadobná pozvánka pre Martina a Katku. Spája grafický dizajn, typografiu a responzívny vývoj HTML e-mailu do ucelenej, personalizovanej pozvánky.",
 
 	  weddingTitle:"Svadobná Pozvánka",
-	  weddingP:"Vlastný návrh digitálneho svadobnej pozvánky vo forme HTML e-mailu, ktorý spája výraznú typografiu, osobné vizuálne prvky a jednoduchý online formulár na potvrdenie záujmu o ubytovanie.",
+	  weddingP:"Vlastný návrh digitálnej svadobnej pozvánky vo forme HTML e-mailu, ktorý spája výraznú typografiu, osobné vizuálne prvky a jednoduchý online formulár na potvrdenie záujmu o ubytovanie.",
 	  weddingTags:"[Dizajn E-mailov] · [Digitálna Pozvánka] · [UI/UX] · [Grafický Dizajn] · [Vývoj HTML/CSS]",
 	  
 
