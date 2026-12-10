@@ -10,10 +10,10 @@ const translations = {
     heroComposer: "Composer",
     heroDesigner: "Designer",
 
-    graphicDesignIndex: "* Graphic Design",
-    theatreCompositionsIndex: "* Theatre Compositions",
-    alternativeMusicIndex: "* Alternative Music",
-    eventPromotionIndex: "* Event Promotion",
+    graphicDesignIndex: " Graphic Design",
+    theatreCompositionsIndex: " Theatre Compositions",
+    alternativeMusicIndex: " Alternative Music",
+    eventPromotionIndex: " Event Promotion",
 
     graphicDesign: "Graphic Design",
     theatreCompositions: "Theatre Compositions",
@@ -22,18 +22,18 @@ const translations = {
 
     heroDescription: "is a Slovak musician, composer, sound engineer, producer and graphic designer creating independent music, original theatre compositions, sound design, visual identities, websites and promotional work.",
 
-    featuredWorkLink: "* Featured Work",
-    designedBy: "→ Designed by Jakub Hudaček",
+    featuredWorkLink: " Case Studies",
+    designedBy: " Designed by Jakub Hudaček",
 
-    introductionLabel: "→ Introduction",
+    introductionLabel: " Introduction",
     introductionTitle: "Hi, my name is Jakub and I'm a...",
     introductionText: "Multidisciplinary independent artist who combines songwriting, composition, production, design, and technology. I'm motivated by building meaningful, cohesive work that lasts, and I'm willing to invest significant time refining both the artistic and technical sides of my projects rather than settling for something merely good enough.",
     continueReading: "Continue Reading",
 
-    newestWorkTitle: "* Newest Work",
-    newestWorkDescription: "→ Newest projects include Na Skle Maľované, official promotional campaign for an upcoming musical production and a Christmas campaign concept developed and completed within one day for Upratovanie Liptov.",
+    newestWorkTitle: " Newest Work",
+    newestWorkDescription: " Newest projects include Na Skle Maľované, official promotional campaign for an upcoming musical production and a Christmas campaign concept developed and completed within one day for Upratovanie Liptov.",
 	  
-	     kampanHeadline: "* Christmas Campaign Development & Social Media Design",
+	     kampanHeadline: " Christmas Campaign Development & Social Media Design",
     kampanP: "A Christmas campaign concept for Upratovanie Liptov, built around the idea that not everything has to be done personally.",
 	  kampanTags: "[Campaign Development] · [Art Direction] · [Graphic Design] · [Social Media Management]",
 
@@ -44,31 +44,31 @@ const translations = {
 	  
 	  
 
-    featuredWorkTitle: "* Featured Work",
-    featuredWorkDescription: "→ Selected projects showcasing some of my most recent and favourite creative work across music, design, and visual media.",
+    featuredWorkTitle: " Case Studies",
+    featuredWorkDescription: " Selected projects showcasing some of my most recent and favourite creative work across music, design, and visual media.",
 
     samsungTags: "[Event Photography] · [Photo Editing] · [Graphic Design]",
     samsungP: "Event photography, image selection and post-production for Samsung Solve for Tomorrow, including the preparation of final photographs for client delivery.",
 
-    birthdayInvitation: "* Animated Birthday Invitation",
+    birthdayInvitation: " Animated Birthday Invitation",
     birthdayInvitationTags: "[Graphic Design] · [Motion Graphics] · [Event Promotion]",
     birthdayP: "An original animated invitation produced for a 50th birthday celebration, combining motion graphics, video editing and custom-composed music.",
 
-    personalPortfolio: "* Personal Portfolio",
+    personalPortfolio: " Personal Portfolio",
     personalPortfolioTags: "[Web Design] · [Front-end Development] · [SEO]",
     personalPortfolioP: "A self-designed and developed portfolio website presenting my work across music composition, theatre, graphic design and digital media.",
 
     adultsAreWeirdTags: "[Theatre Composition] · [Sound Engineering] · [Graphic Design]",
     adultsAreWeirdP: "Two original orchestral compositions created for the award-winning stage production Adults Are Definitely Very Weird.",
 
-    resumeLabel: "→ Resume",
+    resumeLabel: " Resume",
     resumeTitle: "Seven years of multidisciplinary creative experience.",
     resumeText: "From composing theatre soundtracks and producing independent music to designing visual identities, websites and promotional campaigns, I've built experience across multiple creative disciplines. Explore my professional background, selected projects, technical skills and work history in my complete resume.",
     viewResume: "View the Resume",
 	  downloadResume: "Download the Resume",
 
-    recognitionTitle: "* Recognition & Highlights",
-    recognitionDescription: "→ A selection of productions, releases and projects that represent my work across theatre, music and design.",
+    recognitionTitle: " Recognition & Highlights",
+    recognitionDescription: " A selection of productions, releases and projects that represent my work across theatre, music and design.",
 
     musicCompositionAW: "MUSIC COMPOSITIONS",
     theatreCompositionAW: "THEATRE COMPOSITIONS",
@@ -82,8 +82,8 @@ const translations = {
 
     milestoneChudaczek: "I composed the original music for the theatre production Chudacźek. My work extended beyond composition to include live sound engineering and the creation of venue-specific sound designs, adapting the production’s sonic environment to each performance space. The production was presented at several festivals, including Kremnické Gagy, and received media coverage through an interview with the lead actress published by Denník N.",
 
-    stillLearning: "* Skills & Technologies",
-    skillsDescription: "→ A snapshot of the tools, disciplines, and skills I currently use across my creative work.",
+    stillLearning: " Skills & Technologies",
+    skillsDescription: " A snapshot of the tools, disciplines, and skills I currently use across my creative work.",
 
     Advanced: "Advanced",
     Intermediate: "Intermediate",
@@ -96,8 +96,8 @@ const translations = {
     projectDevelopment: "Project Development",
     communication: "Communication",
 
-    referenceTitle: "* References",
-    referenceSubTitle: "→ A selection of some of the kind words from people I've worked with.",
+    referenceTitle: " References",
+    referenceSubTitle: " A selection of some of the kind words from people I've worked with.",
 
     referenceSpan01: "Program Manager at digiPeers",
     referenceText01: "!",
@@ -108,20 +108,20 @@ const translations = {
     referenceSpan03: "Website Administrator at digiPeers",
     referenceText03: "!",
 
-    collaborationLabel: "→ Collaboration",
+    collaborationLabel: " Collaboration",
     collaborationTitle: "Looking to get in touch for collaborations in music, design, or anything in between?",
     collaborationText: "I'm available for commissions and collaborations across theatre composition, music production, graphic design, branding, websites, and promotional campaigns. Whether you're starting with a rough idea or a finished concept, I'd be glad to discuss how I can contribute to your project.",
-    getInTouch: "→ Get in touch",
+    getInTouch: " Get in touch",
 
-    menuHome: "* Home",
-    menuMidheaven: "* Midheaven",
-    menuTheatre: "* Theatre Compositions",
-    menuGraphicDesign: "* Graphic Design",
-    menuEventPromotion: "* Event Promotion",
-    menuDiscography: "* Discography",
-    menuResume: "* Resume",
-    menuAbout: "* About me",
-    menuContact: "* Contact",
+    menuHome: " Home",
+    menuMidheaven: " Midheaven",
+    menuTheatre: " Theatre Compositions",
+    menuGraphicDesign: " Graphic Design",
+    menuEventPromotion: " Event Promotion",
+    menuDiscography: " Discography",
+    menuResume: " Resume",
+    menuAbout: " About me",
+    menuContact: " Contact",
 
     letsTalk: "Let's talk.",
     slovakia: "Slovakia",
@@ -131,22 +131,22 @@ const translations = {
     legendSound: "[S] Sound Engineering",
     legendPromotion: "[P] Event Promotion",
     legendOthers: "[O] Others",
-    legendContents: "→ Contents",
+    legendContents: " Contents",
 
     searchPlaceholder: "Search...",
-    quickLinks: "Quick → Links",
+    quickLinks: "Quick  Links",
     quickGraphicDesign: "Graphic Design [D]",
     quickAdults: "Adults Are Definitely Very Weird [M,S]",
     quickCigani: "Cigáni Idú Do Neba [P,D]",
     quickResume: "Resume [O]",
     quickContact: "Contact [O]",
 
-    footerHeading: "* Wanna Work Together?",
+    footerHeading: " Wanna Work Together?",
     sendEmail: "Send me an e-mail",
     giveCall: "Give me a call",
-    footerDisciplines: "* Disciplines",
-    footerExplore: "* Explore",
-    footerSocials: "* Socials",
+    footerDisciplines: " Disciplines",
+    footerExplore: " Explore",
+    footerSocials: " Socials",
 
     footerTheatreCompositions: "Theatre Compositions",
     footerIndependentMusic: "Independent Music",
@@ -164,10 +164,10 @@ const translations = {
     heroComposer: "Skladateľ",
     heroDesigner: "Grafik",
 
-    graphicDesignIndex: "* Grafický Dizajn",
-    theatreCompositionsIndex: "* Divadelná Tvorba",
-    alternativeMusicIndex: "* Alternatívna Hudba",
-    eventPromotionIndex: "* Eventové Promo",
+    graphicDesignIndex: " Grafický Dizajn",
+    theatreCompositionsIndex: " Divadelná Tvorba",
+    alternativeMusicIndex: " Alternatívna Hudba",
+    eventPromotionIndex: " Eventové Promo",
 
     graphicDesign: "Grafický Dizajn",
 	independentMusic: "Nezávislá Hudba",
@@ -177,19 +177,19 @@ const translations = {
 
     heroDescription: "je slovenský hudobník, skladateľ, zvukový technik, producent a grafický dizajnér. Venuje sa nezávislej hudbe, autorskej divadelnej tvorbe, zvukovému dizajnu, vizuálnym identitám, webovým stránkam a propagačným projektom.",
 
-    featuredWorkLink: "* Vybraná Tvorba",
-    designedBy: "→ Dizajn navrhol Jakub Hudaček",
+    featuredWorkLink: "Projektové Štúdie",
+    designedBy: " Dizajn navrhol Jakub Hudaček",
 
-    introductionLabel: "→ Predstavenie",
+    introductionLabel: " Predstavenie",
     introductionTitle: "Ahoj, volám sa Jakub a som...",
     introductionText: "Multidisciplinárny nezávislý umelec, ktorý prepája písanie piesní, komponovanie, produkciu, dizajn a technológie. Mojou motiváciou je vytvárať zmysluplné a ucelené diela, ktoré pretrvajú. Som ochotný venovať značné množstvo času zdokonaľovaniu umeleckej aj technickej stránky svojich projektov a neuspokojiť sa s niečím, čo je iba dostatočne dobré.",
     continueReading: "Čítať Ďalej",
 
-    newestWorkTitle: "* Najnovšia tvorba",
-    newestWorkDescription: "→ Medzi najnovšie projekty patrí Na Skle Maľované, oficiálna propagačná kampaň pre pripravovanú muzikálovú produkciu a koncept vianočnej kampane vyvinutý a dokončený v priebehu jedného dňa pre Upratovanie Liptov.",
+    newestWorkTitle: " Najnovšia tvorba",
+    newestWorkDescription: " Medzi najnovšie projekty patrí Na Skle Maľované, oficiálna propagačná kampaň pre pripravovanú muzikálovú produkciu a koncept vianočnej kampane vyvinutý a dokončený v priebehu jedného dňa pre Upratovanie Liptov.",
 
 	  
-	     kampanHeadline: "* Tvorba Vianočnej Kampane & Dizajn pre Sociálne Siete",
+	     kampanHeadline: " Tvorba Vianočnej Kampane & Dizajn pre Sociálne Siete",
     kampanP: "Koncept vianočnej kampane pre Upratovanie Liptov, postavený na myšlienke, že nie všetko treba robiť osobne.",
 	  kampanTags: "[Tvorba Kampane] · [Art Direction] · [Grafický Dizajn] · [Správa Sociálnych Sietí]",
 	  
@@ -197,31 +197,31 @@ const translations = {
     naSKleTags: "[Eventové Promo] · [Správa Sociálnych Sietí] · [Tvorba Kampane] · [Grafický Dizajn]",
     naSkleP: "Lokálna propagačná kampaň vyvinutá pre muzikálovú inscenáciu Na Skle Maľované v produkcii Jána Ďurovčíka.",
 
-    featuredWorkTitle: "* Vybraná tvorba",
-    featuredWorkDescription: "→ Výber projektov, ktoré predstavujú moju najnovšiu a najobľúbenejšiu tvorbu v oblasti hudby, dizajnu a vizuálnych médií.",
+    featuredWorkTitle: " Vybraná tvorba",
+    featuredWorkDescription: " Výber projektov, ktoré predstavujú moju najnovšiu a najobľúbenejšiu tvorbu v oblasti hudby, dizajnu a vizuálnych médií.",
 
     samsungTags: "[Event Fotografie] · [Foto Editing] · [Grafický Dizajn]",
     samsungP: "Fotografovanie podujatia, výber záberov a postprodukcia pre projekt Samsung Solve for Tomorrow, vrátane prípravy finálnych fotografií na odovzdanie klientovi.",
 
-    birthdayInvitation: "* Animovaná Narodeninová Pozvánka",
+    birthdayInvitation: " Animovaná Narodeninová Pozvánka",
     birthdayInvitationTags: "[Grafický Dizajn] · [Motion Grafika] · [Eventové Promo]",
     birthdayP: "Originálna animovaná pozvánka vytvorená na oslavu 50. narodenín, ktorá kombinuje motion grafiku, strih videa a hudbu zloženú na mieru.",
 
-    personalPortfolio: "* Osobné Portfólio",
+    personalPortfolio: " Osobné Portfólio",
     personalPortfolioTags: "[Web Dizajn] · [Front-end Vývoj] · [SEO]",
     personalPortfolioP: "Vlastnoručne navrhnuté a vytvorené portfólio, ktoré prezentuje moju tvorbu v oblastiach hudobnej kompozície, divadla, grafického dizajnu a digitálnych médií.",
 
     adultsAreWeirdTags: "[Divadelná Hudba] · [Zvuková Réžia] · [Grafický Dizajn]",
     adultsAreWeirdP: "Dve originálne orchestrálne skladby vytvorené pre oceňovanú divadelnú inscenáciu Adults Are Definitely Very Weird.",
 
-    resumeLabel: "→ Resumé",
+    resumeLabel: " Resumé",
     resumeTitle: "Sedem rokov skúseností naprieč kreatívnymi disciplínami.",
     resumeText: "Od komponovania divadelných soundtrackov a produkcie nezávislej hudby až po tvorbu vizuálnych identít, webových stránok a propagačných kampaní som získal skúsenosti v rôznych kreatívnych oblastiach. V kompletnom resumé nájdeš moje pracovné skúsenosti, vybrané projekty, technické zručnosti a profesijné zameranie.",
     viewResume: "Zobraziť Resumé",
 	  	  downloadResume: "Stiahnuť Resumé",
 
-    recognitionTitle: "* Ocenenia a významné projekty",
-    recognitionDescription: "→ Výber inscenácií, vydaných diel a projektov, ktoré reprezentujú moju tvorbu v oblasti divadla, hudby a dizajnu.",
+    recognitionTitle: " Ocenenia a významné projekty",
+    recognitionDescription: " Výber inscenácií, vydaných diel a projektov, ktoré reprezentujú moju tvorbu v oblasti divadla, hudby a dizajnu.",
 
     musicCompositionAW: "HUDOBNÁ KOMPOZÍCIA",
     theatreCompositionAW: "DIVADELNÁ TVORBA",
@@ -237,8 +237,8 @@ const translations = {
 
     milestoneChudaczek: "Zložil som pôvodnú hudbu k divadelnej inscenácii Chudacźek. Táto spolupráca zahŕňala okrem samotnej kompozície aj živé zvukové ozvučenie a tvorbu zvukových dizajnov prispôsobených konkrétnym priestorom, v ktorých sa inscenácia uvádzala. Inscenácia bola predstavená na viacerých festivaloch vrátane festivalu Kremnické Gagy a získala mediálnu pozornosť aj prostredníctvom rozhovoru s hlavnou herečkou, ktorý publikoval Denník N.",
 
-    stillLearning: "* Zručnosti & Technológie",
-    skillsDescription: "→ Prehľad nástrojov, oblastí a zručností, ktoré momentálne využívam vo svojej tvorbe.",
+    stillLearning: " Zručnosti & Technológie",
+    skillsDescription: " Prehľad nástrojov, oblastí a zručností, ktoré momentálne využívam vo svojej tvorbe.",
 
     Advanced: "Pokročilý",
     Intermediate: "Stredne Pokročilý",
@@ -251,8 +251,8 @@ const translations = {
     projectDevelopment: "Rozvoj Projektov",
     communication: "Komunikácia",
 
-    referenceTitle: "* Referencie",
-    referenceSubTitle: "→ Výber niekoľkých milých slov od ľudí, s ktorými som spolupracoval.",
+    referenceTitle: " Referencie",
+    referenceSubTitle: " Výber niekoľkých milých slov od ľudí, s ktorými som spolupracoval.",
 
     referenceSpan01: "Programový Manažér v digiPeers",
     referenceText01: "!",
@@ -263,20 +263,20 @@ const translations = {
     referenceSpan03: "Administrátor Webovej Stránky v digiPeers",
     referenceText03: "!",
 
-    collaborationLabel: "→ Spolupráca",
+    collaborationLabel: " Spolupráca",
     collaborationTitle: "Hľadáš spoluprácu v oblasti hudby, dizajnu alebo čohokoľvek medzi tým?",
     collaborationText: "Som otvorený zákazkám a spolupráci v oblasti divadelnej kompozície, hudobnej produkcie, grafického dizajnu, brandingu, webových stránok a propagačných kampaní. Či už začínaš s prvotným nápadom alebo hotovým konceptom, rád prediskutujem, ako môžem prispieť k tvojmu projektu.",
-    getInTouch: "→ Ozvi sa",
+    getInTouch: " Ozvi sa",
 
-    menuHome: "* Domov",
-    menuMidheaven: "* Midheaven",
-    menuTheatre: "* Divadelná Tvorba",
-    menuGraphicDesign: "* Grafický Dizajn",
-    menuEventPromotion: "* Eventové Promo",
-    menuDiscography: "* Diskografia",
-    menuResume: "* Resumé",
-    menuAbout: "* O Mne",
-    menuContact: "* Kontakt",
+    menuHome: " Domov",
+    menuMidheaven: " Midheaven",
+    menuTheatre: " Divadelná Tvorba",
+    menuGraphicDesign: " Grafický Dizajn",
+    menuEventPromotion: " Eventové Promo",
+    menuDiscography: " Diskografia",
+    menuResume: " Resumé",
+    menuAbout: " O Mne",
+    menuContact: " Kontakt",
 
     letsTalk: "Ozvi sa mi.",
     slovakia: "Slovensko",
@@ -286,22 +286,22 @@ const translations = {
     legendSound: "[S] Zvuková Réžia",
     legendPromotion: "[P] Eventové Promo",
     legendOthers: "[O] Ostatné",
-    legendContents: "→ Obsah",
+    legendContents: " Obsah",
 
     searchPlaceholder: "Hľadať...",
-    quickLinks: "Rýchle → Odkazy",
+    quickLinks: "Rýchle  Odkazy",
     quickGraphicDesign: "Grafický Dizajn [D]",
     quickAdults: "Adults Are Definitely Very Weird [M,S]",
     quickCigani: "Cigáni Idú Do Neba [P,D]",
     quickResume: "Resumé [O]",
     quickContact: "Kontakt [O]",
 
-    footerHeading: "* Chceš Spoluprácu?",
+    footerHeading: " Chceš Spoluprácu?",
     sendEmail: "Napíš mi e-mail",
     giveCall: "Ozvi sa mi",
-    footerDisciplines: "* Disciplíny",
-    footerExplore: "* Preskúmaj",
-    footerSocials: "* Sociálne Siete",
+    footerDisciplines: " Disciplíny",
+    footerExplore: " Preskúmaj",
+    footerSocials: " Sociálne Siete",
 
     footerTheatreCompositions: "Divadelná Tvorba",
     footerIndependentMusic: "Nezávislá Hudba",
@@ -316,7 +316,7 @@ const translations = {
 
 const resumeTranslations = {
   // Header and profile
-  resumeKicker: "→ Resumé",
+  resumeKicker: " Resumé",
   resumeHeadline: "Grafický dizajnér · Digitálny dizajn · Vizuálna identita",
   resumeSummary: "Grafický dizajnér so skúsenosťami od roku 2018 v oblasti vizuálnych identít, digitálnej a tlačenej komunikácie, webdizajnu a kreatívnej produkcie. Dizajnérsky prístup prepája s praktickými skúsenosťami v hudbe, divadle, propagácii podujatí a audiovizuálnej tvorbe.",
   resumeLocation: "Žilina a Poprad, Slovensko",
@@ -329,10 +329,10 @@ const resumeTranslations = {
   resumeToolsValue: "Adobe Suite, HTML/CSS/JS, Logic Pro",
   resumeLanguages: "JAZYKY",
 
-  resumeProfile: "→ Profil",
+  resumeProfile: " Profil",
   resumeProfileCopy: "Grafický dizajnér s multidisciplinárnym zázemím v oblasti vizuálnej komunikácie, brandingu, digitálneho obsahu a webdizajnu. Od roku 2018 vytváram vizuálne koncepty a dizajnové materiály pre nezávislé projekty, kultúrne produkcie a online platformy. Moja práca zahŕňa vizuálne identity, propagačné kampane, redakčný a tlačený dizajn, grafiku pre sociálne siete a responzívne webové stránky. Popri dizajne mám praktické skúsenosti s hudobnou produkciou, divadelnou kompozíciou, zvukovou réžiou a eventovou fotografiou. Projekty dokážem samostatne viesť od prvotného zadania cez tvorbu konceptu a produkciu až po finálne odovzdanie.",
 
-  resumeExperienceSection: "→ Pracovné skúsenosti",
+  resumeExperienceSection: " Pracovné skúsenosti",
 
   // Freelance design
   resumeFreelance: "Grafický dizajnér - Freelance a samostatné projekty",
@@ -397,7 +397,7 @@ const resumeTranslations = {
   resumeCook2: "Dodržiavanie hygienických štandardov a práca v dynamickom prostredí kuchyne.",
 
   // Projects
-  resumeProjects: "→ Vybrané projekty",
+  resumeProjects: " Vybrané projekty",
   projectCampaign: "Kampaň a propagácia",
   projectPhotography: "Eventová fotografia",
   projectWebsite: "Webdizajn a vývoj",
@@ -407,7 +407,7 @@ const resumeTranslations = {
   projectBook: "Písanie, dizajn a vlastné vydanie",
 
   // Education
-  resumeEducation: "→ Vzdelanie",
+  resumeEducation: " Vzdelanie",
   resumeSchool: "Stredná odborná škola technická Kukučínova",
   resumeEducationDegree: "Grafik digitálnych médií",
   resumeErasmus: "Erasmus+ Medzinárodná výmena v oblasti dizajnu",
@@ -415,7 +415,7 @@ const resumeTranslations = {
   resumeErasmusDate: "Jún 2022",
 
   // Skills
-  resumeSkills: "→ Zručnosti",
+  resumeSkills: " Zručnosti",
   resumeLanguageSkills: "Jazyky",
   resumeSlovak: "Slovenčina - Rodný jazyk",
   resumeEnglish: "Angličtina - Pokročilá",
@@ -454,7 +454,7 @@ const resumeTranslations = {
   resumeLiveSound: "Živá zvuková réžia",
 
   resumeSoftware: "Softvér",
-  resumeOther: "→ Ďalšie informácie",
+  resumeOther: " Ďalšie informácie",
   resumeDriversLicense: "Vodičské oprávnenie: AM / B / B1",
   resumeValues: "Pracovné hodnoty: kreativita, čestnosť, zvedavosť, dôslednosť a zmysel pre detail."
 };
