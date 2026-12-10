@@ -31,7 +31,7 @@ const translations = {
     continueReading: "Continue Reading",
 
     newestWorkTitle: " Newest Work",
-    newestWorkDescription: " Newest projects include Na Skle Maľované, official promotional campaign for an upcoming musical production and a Christmas campaign concept developed and completed within one day for Upratovanie Liptov.",
+    newestWorkDescription: " The latest project is a custom-designed digital wedding invitation for Martin & Katka, combining graphic design, typography and responsive HTML email development into a complete, personalised invitation experience.",
 	  
 	     kampanHeadline: " Christmas Campaign Development & Social Media Design",
     kampanP: "A Christmas campaign concept for Upratovanie Liptov, built around the idea that not everything has to be done personally.",
@@ -186,8 +186,14 @@ const translations = {
     continueReading: "Čítať Ďalej",
 
     newestWorkTitle: " Najnovšia tvorba",
-    newestWorkDescription: " Medzi najnovšie projekty patrí Na Skle Maľované, oficiálna propagačná kampaň pre pripravovanú muzikálovú produkciu a koncept vianočnej kampane vyvinutý a dokončený v priebehu jedného dňa pre Upratovanie Liptov.",
+    newestWorkDescription: "Najnovším projektom je digitálne svadobné oznámenie pre Martina a Katku. Spája grafický dizajn, typografiu a responzívny vývoj HTML e-mailu do ucelenej, personalizovanej pozvánky.",
 
+	  weddingTitle:"Svadobná Pozvánka",
+	  weddingP:"Vlastný návrh digitálneho svadobného oznámenia vo forme HTML e-mailu, ktorý spája výraznú typografiu, osobné vizuálne prvky a jednoduchý online formulár na potvrdenie záujmu o ubytovanie.",
+	  weddingTags:"[Dizajn E-mailov] · [Digitálne Oznámenie] · [UI/UX] · [Grafický Dizajn] · [Vývoj HTML/CSS]",
+	  
+
+	  
 	  
 	     kampanHeadline: " Tvorba Vianočnej Kampane & Dizajn pre Sociálne Siete",
     kampanP: "Koncept vianočnej kampane pre Upratovanie Liptov, postavený na myšlienke, že nie všetko treba robiť osobne.",
