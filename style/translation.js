@@ -38,7 +38,7 @@ const translations = {
 	  kampanTags: "[Campaign Development] · [Art Direction] · [Graphic Design] · [Social Media Management]",
 
     naSKleTags: "[Event Promotion] · [Social Media Management] · [Campaign Development] · [Graphic Design]",
-    naSkleP: "A local promotional campaign developed for the musical production Na Skle Maľované, produced by Ján Ďurovčík.",
+    naSkleP: "A local promotional campaign developed for the musical production Na skle maľované, produced by Ján Ďurovčík. The campaign contributed to an approximately 7% increase in ticket sales for the final sold-out performance, with a capacity of over 1,200 seats.",
 	  
 	
 	  
@@ -201,7 +201,7 @@ const translations = {
 	  
 	  
     naSKleTags: "[Eventové Promo] · [Správa Sociálnych Sietí] · [Tvorba Kampane] · [Grafický Dizajn]",
-    naSkleP: "Lokálna propagačná kampaň vyvinutá pre muzikálovú inscenáciu Na Skle Maľované v produkcii Jána Ďurovčíka.",
+    naSkleP: "Lokálna propagačná kampaň vytvorená pre muzikálovú produkciu Na skle maľované v réžii a produkcii Jána Ďurovčíka. Kampaň prispela k približne 7 % nárastu predaja vstupeniek na posledné vypredané predstavenie s kapacitou viac ako 1 200 miest.",
 
     featuredWorkTitle: " Vybraná tvorba",
     featuredWorkDescription: " Výber projektov, ktoré predstavujú moju najnovšiu a najobľúbenejšiu tvorbu v oblasti hudby, dizajnu a vizuálnych médií.",
@@ -320,160 +320,8 @@ const translations = {
 };
 
 
-const resumeTranslations = {
-  // Header and profile
-  resumeKicker: " Resumé",
-  resumeHeadline: "Grafický dizajnér · Digitálny dizajn · Vizuálna identita",
-  resumeSummary: "Grafický dizajnér so skúsenosťami od roku 2018 v oblasti vizuálnych identít, digitálnej a tlačenej komunikácie, webdizajnu a kreatívnej produkcie. Dizajnérsky prístup prepája s praktickými skúsenosťami v hudbe, divadle, propagácii podujatí a audiovizuálnej tvorbe.",
-  resumeLocation: "Žilina a Poprad, Slovensko",
-
-  resumeExperience: "SKÚSENOSTI",
-  resumeYears: "Od roku 2018",
-  resumeDisciplines: "ODBORY",
-  resumeDisciplinesValue: "Dizajn, Hudba, Divadlo",
-  resumeTools: "NÁSTROJE",
-  resumeToolsValue: "Adobe Suite, HTML/CSS/JS, Logic Pro",
-  resumeLanguages: "JAZYKY",
-
-  resumeProfile: " Profil",
-  resumeProfileCopy: "Grafický dizajnér s multidisciplinárnym zázemím v oblasti vizuálnej komunikácie, brandingu, digitálneho obsahu a webdizajnu. Od roku 2018 vytváram vizuálne koncepty a dizajnové materiály pre nezávislé projekty, kultúrne produkcie a online platformy. Moja práca zahŕňa vizuálne identity, propagačné kampane, redakčný a tlačený dizajn, grafiku pre sociálne siete a responzívne webové stránky. Popri dizajne mám praktické skúsenosti s hudobnou produkciou, divadelnou kompozíciou, zvukovou réžiou a eventovou fotografiou. Projekty dokážem samostatne viesť od prvotného zadania cez tvorbu konceptu a produkciu až po finálne odovzdanie.",
-
-  resumeExperienceSection: " Pracovné skúsenosti",
-
-  // Freelance design
-  resumeFreelance: "Grafický dizajnér - Freelance a samostatné projekty",
-  resumeFreelanceDate: "Slovensko | 2018 - Súčasnosť",
-  resumeFreelance1: "Tvorba vizuálnych identít, logotypov a súvisiacich značkových materiálov.",
-  resumeFreelance2: "Dizajn plagátov, grafiky kampaní, reklamných a propagačných materiálov.",
-  resumeFreelance3: "Tvorba digitálneho obsahu a grafiky pre sociálne siete.",
-  resumeFreelance4: "Sadzba, typografia a redakčný dizajn pre tlačené aj digitálne formáty.",
-  resumeFreelance5: "Tvorba vizuálnych konceptov a jednotných dizajnových systémov naprieč materiálmi projektu.",
-  resumeFreelance6: "Návrh a tvorba jednoduchých responzívnych webových stránok pomocou HTML, CSS a JavaScriptu.",
-  resumeFreelance7: "Príprava a úprava fotografického a video obsahu pre digitálnu komunikáciu.",
-  resumeFreelance8: "Samostatná realizácia projektov od úvodného konceptu a návrhu až po finálne spracovanie.",
-
-  // Midheaven
-  resumeMidheaven: "Midheaven - Hudobný a kreatívny projekt",
-  resumeMidheavenDate: "Slovensko | 2021 - Súčasnosť",
-  resumeMidheaven1: "Spevák, hlavný autor piesní a multiinštrumentalista v nezávislom alternatívnom hudobnom projekte.",
-  resumeMidheaven2: "Tvorba a rozvoj vizuálnej identity projektu a jeho celkového kreatívneho smerovania.",
-  resumeMidheaven3: "Dizajn obalov, grafiky hudobných vydaní, propagačných vizuálov, plagátov a súvisiacich materiálov.",
-  resumeMidheaven4: "Tvorba a správa webovej stránky a digitálnych platforiem kapely.",
-  resumeMidheaven5: "Kompozícia, aranžovanie, nahrávanie a produkcia hudby a spolupráca na hudobných vydaniach.",
-  resumeMidheaven6: "Plánovanie a tvorba vizuálneho a propagačného obsahu pre hudobné vydania a koncertnú činnosť.",
-
-  // Theatre composition
-  resumeComposer: "Skladateľ divadelnej hudby a zvukový dizajnér",
-  resumeComposerDate: "Slovensko | 2023 - Súčasnosť",
-  resumeComposer1: "Kompozícia autorskej hudby a tvorba zvukového dizajnu pre divadelné inscenácie.",
-  resumeComposer2: "Hudobné aranžovanie, nahrávanie, editácia a produkcia autorských skladieb.",
-  resumeComposer3: "Tvorba hudobných atmosfér a zvukových materiálov v súlade s dramatickým smerovaním inscenácie.",
-  resumeComposer4: "Spolupráca s režisérmi, účinkujúcimi a kreatívnymi tímami počas prípravy inscenácií.",
-  resumeComposer5: "Živá obsluha a prispôsobovanie zvukových materiálov rôznym priestorom, v ktorých sa predstavenia uvádzajú.",
-
-  // Event promotion
-  resumeEventPromoter: "Propagácia podujatí a tvorba kampaní - Samostatná činnosť",
-  resumeEventDate: "Slovensko | 2025 - Súčasnosť",
-  resumeEvent1: "Tvorba lokálnych propagačných aktivít pre divadelné a muzikálové inscenácie.",
-  resumeEvent2: "Tvorba vizuálov kampaní, grafiky pre sociálne siete, náhľadových obrázkov udalostí a propagačných príspevkov.",
-  resumeEvent3: "Písanie a príprava propagačných textov pre digitálne kanály.",
-  resumeEvent4: "Správa informácií o podujatiach na sociálnych sieťach a nezávislom regionálnom webe.",
-  resumeEvent5: "Vytvorenie platformy Muzikály Považská Bystrica vrátane loga, vizuálnej identity a digitálnej prezentácie.",
-  resumeEvent6: "Organizácia lokálnej propagácie a distribúcia dodaných plagátov inscenácií.",
-
-  // Live sound
-  resumeSoundEngineer: "Zvukový technik - Živé podujatia a samostatná činnosť",
-  resumeSoundDate: "Slovensko | 2023 - Súčasnosť",
-  resumeSound1: "Ozvučovanie divadelných predstavení, koncertov, konferencií a živých podujatí.",
-  resumeSound2: "Príprava a obsluha zvukových systémov, mikrofónov, signálového routingu, odposluchov a FOH mixáže.",
-  resumeSound3: "Zvukové skúšky, riešenie technických problémov a koordinácia s účinkujúcimi a produkčnými tímami.",
-
-  // Tour guide
-  resumeTourGuide: "Sprievodca - Belianska jaskyňa",
-  resumeTourDate: "Slovensko | Sezónne, 2023 - 2026",
-  resumeTour1: "Sprevádzanie skupín návštevníkov v jaskyni vrátane skupín s približne 90 osobami.",
-  resumeTour2: "Poskytovanie informácií slovenským aj zahraničným návštevníkom.",
-  resumeTour3: "Vedenie prehliadok v slovenskom, anglickom a poľskom jazyku.",
-  resumeTour4: "Organizácia skupín návštevníkov a zabezpečenie zrozumiteľnej komunikácie počas prehliadok.",
-
-  // Hospitality
-  resumeCook: "Pomocný kuchár - Hotel Förer",
-  resumeCookDate: "Rakúsko | Sezónne, 2024 - 2025",
-  resumeCook1: "Pomoc pri príprave jedál, organizácii práce v kuchyni a každodennom chode prevádzky.",
-  resumeCook2: "Dodržiavanie hygienických štandardov a práca v dynamickom prostredí kuchyne.",
-
-  // Projects
-  resumeProjects: " Vybrané projekty",
-  projectCampaign: "Kampaň a propagácia",
-  projectPhotography: "Eventová fotografia",
-  projectWebsite: "Webdizajn a vývoj",
-  projectTheatreMusic: "Divadelná kompozícia",
-  projectLiveRecording: "Živá nahrávka a produkcia",
-  projectAlbum: "Album",
-  projectBook: "Písanie, dizajn a vlastné vydanie",
-
-  // Education
-  resumeEducation: " Vzdelanie",
-  resumeSchool: "Stredná odborná škola technická Kukučínova",
-  resumeEducationDegree: "Grafik digitálnych médií",
-  resumeErasmus: "Erasmus+ Medzinárodná výmena v oblasti dizajnu",
-  resumeErasmusLocation: "Írsko",
-  resumeErasmusDate: "Jún 2022",
-
-  // Skills
-  resumeSkills: " Zručnosti",
-  resumeLanguageSkills: "Jazyky",
-  resumeSlovak: "Slovenčina - Rodný jazyk",
-  resumeEnglish: "Angličtina - Pokročilá",
-  resumePolish: "Poľština - Pokročilá",
-  resumeGerman: "Nemčina - Základy",
-  resumeFrench: "Francúzština - Začiatočník",
-
-  resumeDesign: "Grafický a vizuálny dizajn",
-  resumeGraphicDesign: "Grafický dizajn",
-  resumeBranding: "Vizuálna identita a branding",
-  resumeVisualCommunication: "Vizuálna komunikácia",
-  resumeEditorialDesign: "Redakčný dizajn a sadzba",
-  resumeTypography: "Typografia a kompozícia",
-  resumePrintDesign: "Tlačený a propagačný dizajn",
-  resumeSocialMediaDesign: "Dizajn pre sociálne siete",
-  resumeArtDirection: "Vizuálne smerovanie",
-
-  resumeDigital: "Digitálne prostredie a web",
-  resumeWebDesign: "Webdizajn",
-  resumeFrontEnd: "HTML, CSS a JavaScript",
-  resumeResponsive: "Responzívny webdizajn",
-  resumeSEO: "Základy SEO",
-
-  resumeContent: "Obsah a médiá",
-  resumePhotography: "Eventová a propagačná fotografia",
-  resumePhotoEditing: "Úprava fotografií a postprodukcia",
-  resumeVideoEditing: "Strih videa",
-  resumeMotionGraphics: "Motion grafika",
-  resumeCopywriting: "Tvorba propagačných textov",
-
-  resumeMusicAudio: "Hudba a zvuk",
-  resumeMusicComposition: "Hudobná kompozícia a aranžovanie",
-  resumeMusicProduction: "Hudobná produkcia",
-  resumeRecordingMixing: "Nahrávanie a mixáž",
-  resumeSoundDesign: "Zvukový dizajn",
-  resumeLiveSound: "Živá zvuková réžia",
-
-  resumeSoftware: "Softvér",
-  resumeOther: " Ďalšie informácie",
-  resumeDriversLicense: "Vodičské oprávnenie: AM / B / B1",
-  resumeValues: "Pracovné hodnoty: kreativita, čestnosť, zvedavosť, dôslednosť a zmysel pre detail."
-};
-
-Object.assign(translations.sk, resumeTranslations);
-
-// Add resume translations to the Slovak dictionary.
-Object.assign(translations.sk, resumeTranslations);
 
 
-// ========================================
-// LANGUAGE SWITCHING
-// ========================================
 
 const originalI18nContent = new WeakMap();
 

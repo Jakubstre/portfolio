@@ -1528,8 +1528,7 @@ hr {
   margin-bottom: 52px;
 }
 .section-label {
-  font-size: 12px;
-  : 3px;
+  font-size: 13px;
   opacity: .80;
   margin-bottom: 18px;
 }
@@ -1540,7 +1539,6 @@ hr {
 }
 .resume-item {
   padding: 22px 0;
-  border-top: 1px solid rgba(0, 0, 255, .12);
 }
 .resume-item:first-of-type {
   border-top: none;
