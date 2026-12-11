@@ -78,7 +78,7 @@ body.menu-open {
   border: none;
   box-shadow:
     0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  border-radius: 20px;
+  border-radius: 22px;
   width: fit-content;
   text-align: center;
   padding: 10px 15px;
@@ -123,8 +123,7 @@ body.menu-open {
 .hero-tags span {
   display: inline-block;
   border: none;
-  box-shadow:
-    0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
   padding: 10px 18px;
   border-radius: 100px;
   transition: 0.3s;
@@ -134,6 +133,21 @@ body.menu-open {
   background-color: blue;
   color: white;
 }
+.designed-by {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.designed-by img {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+	filter: grayscale(1);
+}
+
 .cursor-preview {
   position: fixed;
   top: 0;
@@ -143,7 +157,7 @@ body.menu-open {
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  border-radius: 20px;
+  border-radius: 22px;
   background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(2px) saturate(180%);
   -webkit-backdrop-filter: blur(2px) saturate(180%);
@@ -181,7 +195,7 @@ body.menu-open {
   opacity: 0;
   visibility: hidden;
   transform: translateZ(22px) scale(0.97);
-  border-radius: 20px;
+  border-radius: 22px;
   background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(2px) saturate(180%);
   -webkit-backdrop-filter: blur(2px) saturate(180%);
@@ -205,7 +219,7 @@ body.menu-open {
 }
 .hero-right img {
   width: 100%;
-  border-radius: 20px;
+  border-radius: 22px;
   object-fit: cover;
   filter: grayscale(1);
 }
@@ -1146,7 +1160,7 @@ hr {
 }
 .project figcaption {
   margin-top: 18px;
-  border-radius: 20px;
+  border-radius: 22px;
   border: none;
   box-shadow:
     0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
@@ -1352,7 +1366,7 @@ hr {
   border: solid 2px blue;
   display: flex;
   margin: 0 auto;
-  border-radius: 20px;
+  border-radius: 22px;
   text-align: center;
   padding: 20px;
   width: 35%
@@ -1493,7 +1507,7 @@ hr {
 .resume-hero-right img {
   width: 100%;
   display: block;
-  border-radius: 20px;
+  border-radius: 22px;
 }
 .resume-highlights {
   display: grid;
@@ -2002,7 +2016,7 @@ hr {
   min-width: 0;
   padding: 25px;
   border: 2px dotted blue;
-  border-radius: 20px;
+  border-radius: 22px;
   color: blue;
   text-decoration: none;
   overflow: hidden;
@@ -2060,7 +2074,7 @@ hr {
 }
 .improvement {
   margin: 100px 0 50px;
-  border-radius: 20px;
+  border-radius: 22px;
 }
 .improvement-header {
   display: flex;

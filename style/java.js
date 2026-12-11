@@ -311,7 +311,7 @@ if (typeof Lenis !== "undefined") {
   const lenis = new Lenis({
     duration: 2,
     smoothWheel: true,
-    touchMultiplier: 1
+    touchMultiplier: 2
   });
 
   function raf(time) {

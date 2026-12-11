@@ -361,7 +361,6 @@ button, input, textarea {
   .work-page > hr {
     margin: 55px 0;
   }
-  .work-info h3 {}
   .work-info span {
     letter-spacing: 1.5px;
   }
@@ -370,6 +369,7 @@ button, input, textarea {
     grid-template-columns: 1fr;
     align-items: center;
   }
+	.work-info p { font-size: clamp(17px, 2vw, 21px);}
   .featured-work, .milestones {
     margin-top: 60px;
   }

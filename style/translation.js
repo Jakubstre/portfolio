@@ -23,7 +23,7 @@ const translations = {
     heroDescription: "is a Slovak musician, composer, sound engineer, producer and graphic designer creating independent music, original theatre compositions, sound design, visual identities, websites and promotional work.",
 
     featuredWorkLink: " Case Studies",
-    designedBy: " Designed by Jakub Hudaček",
+    designedBy: "by Jakub Hudaček",
 
     introductionLabel: " Introduction",
     introductionTitle: "Hi, my name is Jakub and I'm a...",
@@ -178,7 +178,7 @@ const translations = {
     heroDescription: "je slovenský hudobník, skladateľ, zvukový technik, producent a grafický dizajnér. Venuje sa nezávislej hudbe, autorskej divadelnej tvorbe, zvukovému dizajnu, vizuálnym identitám, webovým stránkam a propagačným projektom.",
 
     featuredWorkLink: "Projektové Štúdie",
-    designedBy: " Dizajn navrhol Jakub Hudaček",
+    designedBy: "od Jakuba Hudačeka",
 
     introductionLabel: " Predstavenie",
     introductionTitle: "Ahoj, volám sa Jakub a som...",
