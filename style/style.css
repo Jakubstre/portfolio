@@ -134,20 +134,18 @@ body.menu-open {
   color: white;
 }
 .designed-by {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
 }
-
 .designed-by img {
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-	filter: grayscale(1);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(1);
 }
-
 .cursor-preview {
   position: fixed;
   top: 0;
@@ -1059,7 +1057,6 @@ hr {
   color: blue;
 }
 .details-title span {
-  : 2px;
   opacity: .80;
 }
 .details-title h2 {
@@ -1074,6 +1071,83 @@ hr {
   margin-bottom: 18px;
   line-height: 1.8;
   font-size: 16px;
+}
+.start {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 35px;
+}
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: center;
+  justify-items: center;
+	margin-bottom: 35px;
+}
+.software-grid img {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+.software-grid span{
+	padding: 50px;
+	  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+	border-radius: 22px;
+	margin-bottom: 10px;
+}
+.intro-start {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  color: blue;
+  margin: 50px auto 20px;
+  padding: 70px;
+  border: none;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border-radius: 22px;
+}
+.intro-start-image {
+  flex: 0 0 300px;
+}
+.intro-start-image img {
+  width: 100%;
+  display: block;
+  border-radius: 11px;
+}
+.intro-start-content {
+  flex: 1;
+}
+.intro-start h2 {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+.intro-start-text {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 100%;
+  margin-bottom: 35px;
+}
+.intro-start-button {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06);
+  color: blue;
+  margin: 0 20px 0 0;
+  text-decoration: none;
+  padding: 14px 18px;
+  border-radius: 99px;
+  transition: .3s;
+}
+.intro-start-button:hover {
+  background: blue;
+  color: white;
 }
 .intro {
   display: flex;
@@ -1102,6 +1176,7 @@ hr {
 .intro-label {
   font-size: 13px;
   margin-bottom: 10px;
+	display: none;
 }
 .intro h2 {
   font-size: 40px;

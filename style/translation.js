@@ -61,8 +61,7 @@ const translations = {
     adultsAreWeirdTags: "[Theatre Composition] · [Sound Engineering] · [Graphic Design]",
     adultsAreWeirdP: "Two original orchestral compositions created for the award-winning stage production Adults Are Definitely Very Weird.",
 
-    resumeLabel: " Resume",
-    resumeTitle: "Seven years of multidisciplinary creative experience.",
+    resumeTitle: "Seven years of creative experience.",
     resumeText: "From composing theatre soundtracks and producing independent music to designing visual identities, websites and promotional campaigns, I've built experience across multiple creative disciplines. Explore my professional background, selected projects, technical skills and work history in my complete resume.",
     viewResume: "View the Resume",
 	  downloadResume: "Download the Resume",

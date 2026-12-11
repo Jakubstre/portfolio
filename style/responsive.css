@@ -1,3 +1,4 @@
+
 @charset "UTF-8";
 /* =========================================================
    GLOBAL RESPONSIVE FOUNDATION
@@ -41,6 +42,117 @@ h1, h2, h3, p, span, a, li {
 button, input, textarea {
   max-width: 100%;
 }
+
+/* =========================================================
+   INTRO START — RESPONSIVE
+========================================================= */
+
+/* Laptop */
+@media (max-width: 1200px) {
+  .start {
+    gap: 25px;
+  }
+
+  .intro-start {
+    padding: 40px;
+  }
+
+  .software-grid img {
+    width: 100%;
+    max-width: 150px;
+  }
+
+  .software-grid span {
+    padding: 35px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .start {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .intro-start {
+    padding: 30px;
+    margin: 30px auto 15px;
+  }
+
+  .software-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .software-grid img {
+    width: 100%;
+    max-width: 110px;
+  }
+
+  .software-grid span {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .start {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .intro-start {
+    padding: 30px 24px;
+    margin: 15px auto;
+  }
+
+  .intro-start h2 {
+    font-size: 32px;
+  }
+
+  .software-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .software-grid img {
+    width: 100%;
+    max-width: 85px;
+  }
+
+  .software-grid span {
+    padding: 25px;
+    margin-bottom: 5px;
+  }
+
+  .intro-button {
+    margin: 0 8px 10px 0;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 400px) {
+  .intro-start {
+    padding: 25px 18px;
+  }
+
+  .intro-start h2 {
+    font-size: 28px;
+  }
+
+  .software-grid {
+    gap: 8px;
+  }
+
+  .software-grid img {
+    max-width: 70px;
+  }
+
+  .software-grid span {
+    padding: 14px 8px;
+  }
+}
+
 /* =========================================================
    ULTRAWIDE — 2200px AND ABOVE
 ========================================================= */
@@ -54,8 +166,8 @@ button, input, textarea {
   .hero-title h1 {
     font-size: 165px;
   }
-
 }
+
 /* =========================================================
    LAPTOPS AND SMALL DESKTOPS — 1200px
 ========================================================= */
@@ -92,7 +204,6 @@ button, input, textarea {
     grid-template-columns: 0.8fr 1fr 1.4fr;
     gap: 20px;
   }
-
   .design-top, .overlay-top {
     gap: 50px;
   }
@@ -100,6 +211,7 @@ button, input, textarea {
     width: 65%;
   }
 }
+
 /* =========================================================
    TABLETS AND SMALL LAPTOPS — 1000px
 ========================================================= */
@@ -134,10 +246,10 @@ button, input, textarea {
     grid-template-columns: 1fr;
     gap: 55px;
   }
-	.work-grid-newest {
-   grid-template-columns: 1fr;
+  .work-grid-newest {
+    grid-template-columns: 1fr;
     gap: 55px;
-}
+  }
   .section-header h2 {
     font-size: clamp(40px, 6vw, 65px);
   }
@@ -226,12 +338,13 @@ button, input, textarea {
   }
   .intro {
     gap: 25px;
-	  width: 100%;
+    width: 100%;
   }
   .intro-image {
     flex-basis: 260px;
   }
 }
+
 /* =========================================================
    TABLETS — 800px
 ========================================================= */
@@ -369,7 +482,9 @@ button, input, textarea {
     grid-template-columns: 1fr;
     align-items: center;
   }
-	.work-info p { font-size: clamp(17px, 2vw, 21px);}
+  .work-info p {
+    font-size: clamp(17px, 2vw, 21px);
+  }
   .featured-work, .milestones {
     margin-top: 60px;
   }
@@ -459,6 +574,10 @@ button, input, textarea {
     margin-bottom: 35px;
   }
 }
+
+/* =========================================================
+   COLLABORATIONS — MOBILE
+========================================================= */
 @media (max-width: 768px) {
   .collaborations {
     padding: 60px 20px 60px;
@@ -479,6 +598,10 @@ button, input, textarea {
     max-height: 35px;
   }
 }
+
+/* =========================================================
+   MOBILE — 600px
+========================================================= */
 @media (max-width: 600px) {
   html {
     scroll-padding-top: 90px;
@@ -573,7 +696,6 @@ button, input, textarea {
   .milestone-card h3 {
     font-size: 30px;
   }
-  
   .search-overlay .quick-links p, .search-overlay .quick-links a, .search-result {
     font-size: 14px !important;
   }
@@ -718,8 +840,6 @@ button, input, textarea {
     font-size: 15px;
     line-height: 1.7;
   }
-  .audio-player-section {
-  }
   .audio-player {
     border-radius: 24px;
   }
@@ -832,7 +952,11 @@ button, input, textarea {
     width: 100%;
   }
 }
-@media (max-width: 480px) {
+
+/* =========================================================
+   SMALL PHONES — 400px
+========================================================= */
+@media (max-width: 400px) {
   .collaborations-logos {
     column-gap: 25px;
     row-gap: 25px;
@@ -844,16 +968,8 @@ button, input, textarea {
     max-width: 100px;
     max-height: 32px;
   }
-}
-/* =========================================================
-   SMALL PHONES — 400px
-========================================================= */
-@media (max-width: 400px) {
   .sheet {
     padding: 16px 16px 0;
-  }
-    {
-    padding: 17px;
   }
   .hero {
     margin-top: 100px;
@@ -873,7 +989,6 @@ button, input, textarea {
     grid-column: auto;
     margin-bottom: 5px;
   }
-
   .tag {
     font-size: 9px;
   }
@@ -926,15 +1041,13 @@ button, input, textarea {
     padding: 18px;
   }
 }
+
 /* =========================================================
    NARROW FOLDABLE PHONES — 350px
 ========================================================= */
 @media (max-width: 350px) {
   .sheet {
     padding: 12px;
-  }
-    {
-    padding: 14px;
   }
   .left img {
     width: 20px;
@@ -950,7 +1063,6 @@ button, input, textarea {
     padding: 7px 9px;
     font-size: 10px;
   }
-
   .project-description h1 {
     font-size: 33px;
   }
@@ -975,13 +1087,11 @@ button, input, textarea {
     border-radius: 18px;
   }
 }
+
 /* =========================================================
    LANDSCAPE PHONES
 ========================================================= */
 @media (max-height: 500px) and (orientation: landscape) {
-    {
-    padding: 12px 25px;
-  }
   .hero {
     margin-top: 85px;
     min-height: auto;
@@ -990,6 +1100,7 @@ button, input, textarea {
     font-size: clamp(45px, 7vw, 75px);
   }
 }
+
 /* =========================================
    FOOTER RESPONSIVE
 ========================================= */
@@ -1007,7 +1118,7 @@ button, input, textarea {
 }
 @media (max-width: 600px) {
   .site-footer {
-	  margin-top: 10%;
+    margin-top: 10%;
     padding: 50px 10px 10px 10px;
     border-radius: 50px 50px 0 0;
   }
@@ -1040,97 +1151,82 @@ button, input, textarea {
   }
 }
 
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
 @media (max-width: 700px) {
-
   :root {
     --notch-closed-width: 500px;
     --notch-open-width: 900px;
   }
-
   nav {
     width: calc(100vw - 24px);
     padding: 12px 18px;
   }
-
   body.menu-open nav,
   body.search-open nav {
     width: calc(100vw - 24px);
   }
-
   .menu-overlay,
   .search-overlay {
     width: 100%;
-	  height: 100%;
+    height: 100%;
     padding: 90px 24px 26px;
   }
-
   .menu-content {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 20px;
     row-gap: 13px;
   }
-
   .menu-content a {
     font-size: clamp(17px, 3.5vw, 22px);
   }
-
   .tag {
     font-size: 9px;
   }
-
   .menu-footer {
     grid-template-columns: 1fr 1fr;
     gap: 22px;
     font-size: 11px;
   }
-
   .footer-right {
     grid-column: 1 / -1;
     align-items: flex-start;
     text-align: left;
-
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .quick-links,
   .search-results {
     gap: 12px 20px;
   }
-
   #searchInput {
     font-size: 27px;
   }
 }
 
 @media (max-width: 420px) {
-
   .menu-content {
     grid-template-columns: 1fr;
   }
-
   .menu-content a {
     font-size: 21px;
   }
-
   .menu-footer {
     grid-template-columns: 1fr;
   }
-
   .footer-right {
     grid-column: auto;
   }
-
   .quick-links,
   .search-results {
     grid-template-columns: 1fr;
   }
-
   .search-overlay,
   .menu-overlay {
     padding-left: 21px;
     padding-right: 21px;
-	  height: 100%;
+    height: 100%;
   }
 }
 
@@ -1139,11 +1235,15 @@ button, input, textarea {
   display: none;
 }
 
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
 @media (prefers-reduced-motion: reduce) {
   .footer-buttons a, .footer-column a {
     transition: none;
   }
 }
+
 /* =========================================================
    TOUCH DEVICES — DISABLE HOVER-ONLY MOVEMENT
 ========================================================= */
@@ -1155,8 +1255,9 @@ button, input, textarea {
     transform: none;
   }
 }
+
 /* =========================================================
-   REDUCED MOTION
+   GLOBAL REDUCED MOTION
 ========================================================= */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -1166,6 +1267,7 @@ button, input, textarea {
     transition-duration: 0.01ms !important;
   }
 }
+
 /* Hide previews on narrow screens and touch devices */
 @media (max-width: 1199px), (hover: none), (pointer: coarse) {
   .cursor-preview, #menuImageLayer {
