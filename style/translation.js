@@ -203,7 +203,7 @@ const translations = {
     naSKleTags: "[Eventové Promo] · [Správa Sociálnych Sietí] · [Tvorba Kampane] · [Grafický Dizajn]",
     naSkleP: "Lokálna propagačná kampaň vytvorená pre muzikálovú produkciu Na skle maľované v réžii a produkcii Jána Ďurovčíka. Kampaň prispela k približne 7 % nárastu predaja vstupeniek na posledné vypredané predstavenie s kapacitou viac ako 1 200 miest.",
 
-    featuredWorkTitle: " Vybraná tvorba",
+    featuredWorkTitle: "Projektové Štúdie",
     featuredWorkDescription: " Výber projektov, ktoré predstavujú moju najnovšiu a najobľúbenejšiu tvorbu v oblasti hudby, dizajnu a vizuálnych médií.",
 
     samsungTags: "[Event Fotografie] · [Foto Editing] · [Grafický Dizajn]",

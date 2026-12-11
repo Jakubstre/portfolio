@@ -24,7 +24,6 @@ body {
   justify-content: center;
   align-items: flex-start;
   min-height: 100vh;
-
   color: blue;
 }
 .loading-screen {
@@ -235,7 +234,8 @@ body.menu-open {
 }
 .hero-info a:hover {
   background: blue;
-  color: white;opacity: .9;
+  color: white;
+  opacity: .9;
 }
 .work-hero {
   width: 100%;
@@ -253,7 +253,6 @@ body.menu-open {
 .milestones {
   margin-top: 60px;
   margin-bottom: 60px;
-
 }
 .milestones-header {
   margin-bottom: 55px;
@@ -456,7 +455,6 @@ body.menu-open {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: contain;
- 
   background-color: whitesmoke;
 }
 .work-label {
@@ -652,7 +650,8 @@ body.menu-open {
   stroke-linejoin: round;
   transition: transform 0.3s ease, color 0.3s ease;
 }
-.language-toggle:hover svg {opacity: .9;
+.language-toggle:hover svg {
+  opacity: .9;
 }
 .right {
   display: flex;
@@ -756,12 +755,12 @@ nav::after {
 body.menu-open nav, body.search-open nav {
   width: min(var(--notch-open-width), calc(100vw - 32px));
 }
-
 .search-icon {
   cursor: pointer;
   transition: transform 0.3s ease;
 }
-.search-icon:hover {opacity: .9;
+.search-icon:hover {
+  opacity: .9;
 }
 .menu-overlay {
   position: fixed;
@@ -970,7 +969,8 @@ hr {
   cursor: pointer;
   transition: background .3s, color .3s;
 }
-.audio-play:hover {opacity: .9;
+.audio-play:hover {
+  opacity: .9;
 }
 .audio-play svg {
   width: 20px;
@@ -1623,10 +1623,32 @@ hr {
   transition: transform .3s ease;
   transform-origin: center;
 }
-.arrow:hover {opacity: .9;
-	
+/* MENU ICON ANIMATION */
+#menuToggle svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  overflow: visible;
 }
-
+#menuToggle .menu-icon path {
+  transform-box: view-box;
+  transform-origin: 12px 12px;
+  transition: transform 0.3s ease;
+}
+/* CLOSED — HAMBURGER */
+#menuToggle .line-top {
+  transform: rotate(0deg) translateY(-2px);
+}
+#menuToggle .line-bottom {
+  transform: rotate(0deg) translateY(2px);
+}
+/* OPEN — X */
+#menuToggle.open .line-top {
+  transform: rotate(45deg) translateY(3px);
+}
+#menuToggle.open .line-bottom {
+  transform: rotate(-45deg) translateY(-3px);
+}
 .desktop-search {
   display: flex;
   align-items: center;
@@ -2180,7 +2202,7 @@ hr {
 .footer-buttons img {
   width: 20px;
   margin-right: 10px;
-	display: none;
+  display: none;
 }
 .footer-buttons a {
   display: inline-flex;
@@ -2194,7 +2216,8 @@ hr {
   text-decoration: none;
   transition: .3s ease;
 }
-.footer-buttons a:hover {opacity: .9;
+.footer-buttons a:hover {
+  opacity: .9;
 }
 .footer-hello {
   background-color: #FFFFFF;
