@@ -663,6 +663,11 @@ button, input, textarea {
   .work-info h3 {
     font-size: 23px;
   }
+	  .work-info p {
+	    font-size: 14px;
+    line-height: 1.6;
+	}
+	
   .work-info span {
     font-size: 10px;
     letter-spacing: 1px;
