@@ -134,7 +134,7 @@ button, input, textarea {
 	  width: 100%;
 	  display: flex;
 	  justify-content: center;
-	  border-radius: 12px;
+	  border-radius: 99px;
       margin: 20px 0 0 0 ;
   }
 	
@@ -673,6 +673,7 @@ button, input, textarea {
   }
   .work-info h3 {
     font-size: var(--font-project);
+	  margin-top: 5%;
   }
 	  .work-info p {
 	    font-size: var(--font-description);
