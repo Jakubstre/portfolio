@@ -40,6 +40,8 @@ const translations = {
     naSKleTags: "[Event Promotion] · [Social Media Management] · [Campaign Development] · [Graphic Design]",
     naSkleP: "A local promotional campaign developed for the musical production Na skle maľované, produced by Ján Ďurovčík. The campaign contributed to an approximately 7% increase in ticket sales for the final sold-out performance, with a capacity of over 1,200 seats.",
 	  
+	  	  strednebaP:"A custom-built website for an independent record label, combining brand identity, music releases, creative services and collaboration opportunities.",
+	  strednebaTags:"[Web Design] · [UI/UX Design] · [Web Development] · [Creative Direction] · [Brand Identity] · [SEO]",
 	
 	  
 	  
@@ -191,7 +193,8 @@ const translations = {
 	  weddingP:"Vlastný návrh digitálnej svadobnej pozvánky vo forme HTML e-mailu, ktorý spája výraznú typografiu, osobné vizuálne prvky a jednoduchý online formulár na potvrdenie záujmu o ubytovanie.",
 	  weddingTags:"[Dizajn E-mailov] · [Digitálna Pozvánka] · [UI/UX] · [Grafický Dizajn] · [Vývoj HTML/CSS]",
 	  
-
+strednebaP:"Custom webová stránka pre nezávislé hudobné vydavateľstvo, ktorá prepája jeho identitu, hudobné vydania, kreatívne služby a možnosti spolupráce.",
+strednebaTags:"[Webdizajn] · [UI/UX dizajn] · [Webový Vývoj] · [Kreatívne Vedenie] · [Identita Značky] · [SEO]",
 	  
 	  
 	     kampanHeadline: " Tvorba Vianočnej Kampane & Dizajn pre Sociálne Siete",
