@@ -1,5 +1,10 @@
 
 @charset "UTF-8";
+/* RESPONSIVE TYPOGRAPHY
+   References the eight-size scale defined in style.css.
+   Hero, gallery and footer display lettering retains its original scaling.
+   Breakpoints, layout, spacing and interaction properties remain unchanged. */
+
 /* =========================================================
    GLOBAL RESPONSIVE FOUNDATION
 ========================================================= */
@@ -107,7 +112,7 @@ button, input, textarea {
   }
 
   .intro-start h2 {
-    font-size: 32px;
+    font-size: var(--font-section);
   }
 
   .software-grid {
@@ -143,7 +148,7 @@ button, input, textarea {
   }
 
   .intro-start h2 {
-    font-size: 28px;
+    font-size: var(--font-section);
   }
 
   .software-grid {
@@ -257,10 +262,10 @@ button, input, textarea {
     gap: 55px;
   }
   .section-header h2 {
-    font-size: clamp(40px, 6vw, 65px);
+    font-size: var(--font-heading);
   }
   .section-header p {
-    font-size: clamp(17px, 2vw, 21px);
+    font-size: var(--font-description);
   }
   .legend-text img {
     width: 100%;
@@ -269,7 +274,7 @@ button, input, textarea {
     margin-top: 20%;
   }
   .contact-content {
-    font-size: clamp(25px, 4vw, 40px);
+    font-size: var(--font-heading);
   }
   .resume-hero, .resume-grid {
     grid-template-columns: 1fr;
@@ -281,7 +286,7 @@ button, input, textarea {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .resume-hero h1 {
-    font-size: clamp(45px, 7vw, 65px);
+    font-size: var(--font-page);
   }
   .resume-sidebar {
     width: 100%;
@@ -301,7 +306,7 @@ button, input, textarea {
     letter-spacing: -0.05em;
   }
   .about-lead {
-    font-size: clamp(20px, 2.8vw, 25px);
+    font-size: var(--font-section);
   }
   .about-grid {
     grid-template-columns: 1fr;
@@ -311,13 +316,13 @@ button, input, textarea {
     grid-column: auto;
   }
   .about-card:first-child p {
-    font-size: 18px;
+    font-size: var(--font-description);
   }
   .about-card h2 {
-    font-size: 27px;
+    font-size: var(--font-section);
   }
   .about-card p {
-    font-size: 17px;
+    font-size: var(--font-description);
   }
   .project-intro {
     grid-template-columns: 1fr;
@@ -327,7 +332,7 @@ button, input, textarea {
     width: 100%;
   }
   .project-description h1 {
-    font-size: clamp(45px, 7vw, 65px);
+    font-size: var(--font-page);
   }
   .project-details {
     grid-template-columns: 1fr;
@@ -368,11 +373,11 @@ button, input, textarea {
   }
   .credit-category {
     grid-column: 1 / -1;
-    font-size: 13px;
+    font-size: var(--font-note);
     margin-bottom: 5px;
   }
   .credit-role, .credit-names {
-    font-size: 13px;
+    font-size: var(--font-body);
   }
   .improvement {
     margin: 70px 0 40px;
@@ -385,11 +390,11 @@ button, input, textarea {
     margin-bottom: 40px;
   }
   .improvement-header h2 {
-    font-size: clamp(38px, 7vw, 55px);
+    font-size: var(--font-heading);
     letter-spacing: -0.04em;
   }
   .improvement-header > p {
-    font-size: 15px;
+    font-size: var(--font-body);
   }
   .skills {
     grid-template-columns: 1fr;
@@ -398,7 +403,7 @@ button, input, textarea {
     padding: 20px 0;
   }
   .skill-name span:first-child {
-    font-size: 18px;
+    font-size: var(--font-project);
   }
   .circle {
     width: 16px;
@@ -419,13 +424,13 @@ button, input, textarea {
     height: 75px;
   }
   .youtube-card h2 {
-    font-size: 25px;
+    font-size: var(--font-section);
   }
   .youtube-card p {
-    font-size: 13px;
+    font-size: var(--font-body);
   }
   .youtube-label {
-    font-size: 10px;
+    font-size: var(--font-caption);
   }
   .raster-gallery {
     grid-template-columns: 1fr;
@@ -457,25 +462,25 @@ button, input, textarea {
     border-radius: 14px;
   }
   .project-meta h2 {
-    font-size: 32px;
+    font-size: var(--font-heading);
   }
   .meta-block {
     padding: 15px 0;
   }
   .meta-block span {
-    font-size: 10px;
+    font-size: var(--font-note);
   }
   .meta-block p {
-    font-size: 15px;
+    font-size: var(--font-body);
   }
   .project-meta a {
-    font-size: 11px;
+    font-size: var(--font-note);
   }
   .details-title h2 {
-    font-size: 32px;
+    font-size: var(--font-section);
   }
   .details-content li {
-    font-size: 14px;
+    font-size: var(--font-description);
   }
   .work-page > hr {
     margin: 55px 0;
@@ -489,7 +494,7 @@ button, input, textarea {
     align-items: center;
   }
   .work-info p {
-    font-size: clamp(17px, 2vw, 21px);
+    font-size: var(--font-description);
   }
   .featured-work, .milestones {
     margin-top: 60px;
@@ -520,7 +525,7 @@ button, input, textarea {
     margin-bottom: 15px;
   }
   .intro h2 {
-    font-size: clamp(30px, 5vw, 40px);
+    font-size: var(--font-heading);
   }
   .contact-cta {
     flex-direction: column;
@@ -533,7 +538,7 @@ button, input, textarea {
     max-width: 350px;
   }
   .contact-cta h2 {
-    font-size: 34px;
+    font-size: var(--font-section);
   }
   .overlay-top {
     flex-direction: column;
@@ -554,7 +559,7 @@ button, input, textarea {
     width: min(100%, 450px);
   }
   .dates a {
-    font-size: clamp(22px, 4vw, 35px);
+    font-size: var(--font-section);
   }
   .split-layout {
     flex-direction: column;
@@ -609,6 +614,12 @@ button, input, textarea {
    MOBILE — 600px
 ========================================================= */
 @media (max-width: 600px) {
+  h1 {
+    font-size: var(--font-heading);
+  }
+  .improvement-header h2, .contact-content {
+    font-size: var(--font-section);
+  }
   html {
     scroll-padding-top: 90px;
   }
@@ -639,20 +650,20 @@ button, input, textarea {
   }
   .hero-tags span {
     padding: 9px 14px;
-    font-size: 13px;
+    font-size: var(--font-note);
   }
   .hero-info {
     margin-top: 25px;
     gap: 20px;
   }
   .hero-info p {
-    font-size: 14px;
+    font-size: var(--font-description);
   }
   .hero-info a {
 	  width: 100%;
 	  text-align: center;
     padding: 9px 14px;
-    font-size: 14px;
+    font-size: var(--font-body);
   }
 
 	
@@ -661,26 +672,26 @@ button, input, textarea {
     gap: 40px;
   }
   .work-info h3 {
-    font-size: 23px;
+    font-size: var(--font-project);
   }
 	  .work-info p {
-	    font-size: 14px;
+	    font-size: var(--font-description);
     line-height: 1.6;
 	}
 	
   .work-info span {
-    font-size: 10px;
+    font-size: var(--font-note);
     letter-spacing: 1px;
   }
   .section-header {
     margin-bottom: 35px;
   }
   .section-header h2 {
-    font-size: clamp(34px, 9vw, 48px);
+    font-size: var(--font-section);
     letter-spacing: -0.04em;
   }
   .section-header p {
-    font-size: 14px;
+    font-size: var(--font-description);
     line-height: 1.6;
   }
   .featured-work, .milestones {
@@ -693,11 +704,11 @@ button, input, textarea {
     margin-bottom: 35px;
   }
   .milestones-header h2 {
-    font-size: clamp(35px, 9vw, 48px);
+    font-size: var(--font-section);
     letter-spacing: -0.04em;
   }
   .milestones-sub {
-    font-size: 14px;
+    font-size: var(--font-description);
     line-height: 1.6;
   }
   .milestones-grid {
@@ -709,16 +720,16 @@ button, input, textarea {
     padding: 24px;
   }
   .milestone-card h3 {
-    font-size: 30px;
+    font-size: var(--font-project);
   }
   .search-overlay .quick-links p, .search-overlay .quick-links a, .search-result {
-    font-size: 14px !important;
+    font-size: var(--font-body) !important;
   }
   .search-box {
     width: min(325px, 100%);
   }
   .search-box input {
-    font-size: 20px !important;
+    font-size: var(--font-project) !important;
   }
   .desktop-search {
     margin-right: 6%;
@@ -730,11 +741,11 @@ button, input, textarea {
     height: 260px;
   }
   .project-meta h2 {
-    font-size: 29px;
+    font-size: var(--font-section);
     margin-bottom: 20px;
   }
   .project-description h1 {
-    font-size: clamp(34px, 9vw, 50px);
+    font-size: var(--font-heading);
     line-height: 0.98;
     letter-spacing: -0.04em;
   }
@@ -742,13 +753,13 @@ button, input, textarea {
     gap: 25px;
   }
   .details-title span {
-    font-size: 10px;
+    font-size: var(--font-note);
   }
   .details-title h2 {
-    font-size: 29px;
+    font-size: var(--font-section);
   }
   .details-content li {
-    font-size: 15px;
+    font-size: var(--font-description);
     line-height: 1.7;
   }
   .work-page > hr {
@@ -762,12 +773,12 @@ button, input, textarea {
     letter-spacing: -1px;
   }
   .raster-title .tag {
-    font-size: 14px;
+    font-size: var(--font-note);
   }
   .raster-item figcaption {
     flex-wrap: wrap;
     gap: 8px;
-    font-size: 10px;
+    font-size: var(--font-caption);
   }
   .raster-footer {
     margin-top: 60px;
@@ -777,10 +788,10 @@ button, input, textarea {
     gap: 30px;
   }
   .resume-hero h1 {
-    font-size: clamp(38px, 10vw, 50px);
+    font-size: var(--font-heading);
   }
   .resume-summary {
-    font-size: 17px;
+    font-size: var(--font-description);
     line-height: 1.6;
   }
   .resume-highlights {
@@ -794,7 +805,7 @@ button, input, textarea {
     margin-bottom: 40px;
   }
   .section-copy {
-    font-size: 14px;
+    font-size: var(--font-description);
     line-height: 1.7;
   }
   .item-head {
@@ -803,10 +814,10 @@ button, input, textarea {
     gap: 8px;
   }
   .item-head h3 {
-    font-size: 19px;
+    font-size: var(--font-project);
   }
   .resume-item li {
-    font-size: 14px;
+    font-size: var(--font-body);
     line-height: 1.6;
   }
   .references-grid {
@@ -827,7 +838,7 @@ button, input, textarea {
     padding-bottom: 60px;
   }
   .about-kicker {
-    font-size: 11px;
+    font-size: var(--font-note);
     letter-spacing: 2px;
     margin-bottom: 20px;
   }
@@ -838,7 +849,7 @@ button, input, textarea {
     margin-bottom: 30px;
   }
   .about-lead {
-    font-size: 19px;
+    font-size: var(--font-project);
     line-height: 1.5;
   }
   .about-grid {
@@ -848,11 +859,11 @@ button, input, textarea {
     padding-top: 20px;
   }
   .about-card h2 {
-    font-size: 23px;
+    font-size: var(--font-section);
     margin-bottom: 18px;
   }
   .about-card p, .about-card:first-child p {
-    font-size: 15px;
+    font-size: var(--font-description);
     line-height: 1.7;
   }
   .audio-player {
@@ -868,15 +879,15 @@ button, input, textarea {
     gap: 6px;
   }
   .audio-track-title span:first-child {
-    font-size: 13px;
+    font-size: var(--font-note);
   }
   .audio-track-title span:last-child {
-    font-size: 8px;
+    font-size: var(--font-caption);
     text-align: left;
   }
   .audio-progress-container {
     gap: 8px;
-    font-size: 11px;
+    font-size: var(--font-caption);
   }
   .intro {
     display: flex;
@@ -889,10 +900,10 @@ button, input, textarea {
     max-width: 100%;
   }
   .intro h2 {
-    font-size: 30px;
+    font-size: var(--font-section);
   }
   .intro-text {
-    font-size: 15px;
+    font-size: var(--font-description);
     line-height: 1.7;
   }
 
@@ -905,7 +916,7 @@ button, input, textarea {
     gap: 25px;
   }
   .contact-cta h2 {
-    font-size: 30px;
+    font-size: var(--font-section);
   }
   .cta-image {
     max-width: 280px;
@@ -918,27 +929,27 @@ button, input, textarea {
     margin-top: 0;
   }
   .overlay-text p {
-    font-size: 15px;
+    font-size: var(--font-description);
     padding: 16px;
   }
   .overlay-meta p {
-    font-size: 15px;
+    font-size: var(--font-body);
   }
   .event-project figcaption, .project figcaption {
     padding: 16px;
   }
   .event-project h3, .project h3 {
-    font-size: 14px;
+    font-size: var(--font-project);
   }
   .event-project p, .project p {
-    font-size: 14px;
+    font-size: var(--font-note);
   }
   .dates {
     width: 100%;
     padding: 15px;
   }
   .dates a {
-    font-size: 22px;
+    font-size: var(--font-section);
   }
   .translation-notice {
     right: 15px;
@@ -992,7 +1003,7 @@ button, input, textarea {
   }
   .hero-tags span {
     padding: 8px 11px;
-    font-size: 15px;
+    font-size: var(--font-note);
   }
   .credit-row {
     grid-template-columns: 1fr;
@@ -1003,25 +1014,25 @@ button, input, textarea {
     margin-bottom: 5px;
   }
   .tag {
-    font-size: 9px;
+    font-size: var(--font-caption);
   }
   .resume-hero h1 {
-    font-size: 36px;
+    font-size: var(--font-heading);
   }
   .resume-summary {
-    font-size: 15px;
+    font-size: var(--font-description);
   }
   .resume-highlights {
     grid-template-columns: 1fr;
   }
   .milestones-header h2 {
-    font-size: 35px;
+    font-size: var(--font-section);
   }
   .milestone-card {
     padding: 20px;
   }
   .milestone-card h3 {
-    font-size: 27px;
+    font-size: var(--font-project);
   }
   .reference-header {
     gap: 12px;
@@ -1031,10 +1042,10 @@ button, input, textarea {
     height: 54px;
   }
   .reference-info h3 {
-    font-size: 14px;
+    font-size: var(--font-body);
   }
   .reference-info span {
-    font-size: 11px;
+    font-size: var(--font-note);
   }
   .audio-player {
     padding: 12px;
@@ -1048,7 +1059,7 @@ button, input, textarea {
     padding: 18px;
   }
   .intro h2, .contact-cta h2 {
-    font-size: 27px;
+    font-size: var(--font-section);
   }
   .left-panel, .right-panel {
     padding: 18px;
@@ -1074,26 +1085,26 @@ button, input, textarea {
   }
   .hero-tags span {
     padding: 7px 9px;
-    font-size: 10px;
+    font-size: var(--font-note);
   }
   .project-description h1 {
-    font-size: 33px;
+    font-size: var(--font-heading);
   }
   .raster-title h1 {
     font-size: 32px;
   }
   .milestones-header h2 {
-    font-size: 31px;
+    font-size: var(--font-section);
   }
   .reference-image {
     width: 48px;
     height: 48px;
   }
   .reference-info h3 {
-    font-size: 13px;
+    font-size: var(--font-body);
   }
   .reference-info span {
-    font-size: 10px;
+    font-size: var(--font-note);
   }
   .audio-player {
     flex-wrap: wrap;
@@ -1145,16 +1156,16 @@ button, input, textarea {
     margin-bottom: 15px;
   }
   .footer-contact h2 {
-    font-size: clamp(45px, 11vw, 65px);
+    font-size: var(--font-page);
     letter-spacing: -3px;
     margin-bottom: 30px;
   }
   .footer-column h3 {
-    font-size: 14px;
+    font-size: var(--font-body);
     margin-bottom: 15px;
   }
   .footer-column a {
-    font-size: 14px;
+    font-size: var(--font-body);
   }
   .footer-big-type {
     font-size: 21vw;
@@ -1192,15 +1203,15 @@ button, input, textarea {
     row-gap: 13px;
   }
   .menu-content a {
-    font-size: clamp(17px, 3.5vw, 22px);
+    font-size: var(--font-project);
   }
   .tag {
-    font-size: 9px;
+    font-size: var(--font-caption);
   }
   .menu-footer {
     grid-template-columns: 1fr 1fr;
     gap: 22px;
-    font-size: 11px;
+    font-size: var(--font-caption);
   }
   .footer-right {
     grid-column: 1 / -1;
@@ -1214,7 +1225,7 @@ button, input, textarea {
     gap: 12px 20px;
   }
   #searchInput {
-    font-size: 27px;
+    font-size: var(--font-section);
   }
 }
 
@@ -1223,7 +1234,7 @@ button, input, textarea {
     grid-template-columns: 1fr;
   }
   .menu-content a {
-    font-size: 21px;
+    font-size: var(--font-project);
   }
   .menu-footer {
     grid-template-columns: 1fr;
