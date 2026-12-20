@@ -1,3 +1,5 @@
+// Resolve search links from the project root on both root and case-study pages.
+const portfolioScriptURL = document.currentScript.src;
 const toggle = document.getElementById("menuToggle");
 const menu = document.getElementById("menu");
 const body = document.body;
@@ -183,97 +185,97 @@ document.addEventListener("keydown", (e) => {
 const pages = [
 
   {
-    title: "Adults Are Definitely Very Weird [M,S]",
+    title: "Adults Are Definitely Very Weird [M,S]", i18n: "quickAdults",
     url: "featured-work/tc-adults-are-definitely-very-weird.html"
   },
   {
-    title: "Resume [O]",
+    title: "Resume [O]", i18n: "quickResume",
     url: "resume.html"
   },
   {
-    title: "Discography [M,S,D]",
+    title: "Discography [M,S,D]", i18n: "searchDiscography",
     url: "full-discography.html"
   },
   {
-    title: "Contact [O]",
+    title: "Contact [O]", i18n: "quickContact",
     url: "contact.html"
   },
 
   {
-    title: "Graphic Design [D]",
+    title: "Graphic Design [D]", i18n: "quickGraphicDesign",
     url: "design.html"
   },
   {
-    title: "Web Design [D]",
+    title: "Web Design [D]", i18n: "searchWebDesign",
     url: "web-design.html"
   },
   {
-    title: "Raster Design [D]",
+    title: "Raster Design [D]", i18n: "searchRasterDesign",
     url: "raster-design.html"
   },
   {
-    title: "Video Design [D]",
+    title: "Video Design [D]", i18n: "searchVideoDesign",
     url: "video-design.html"
   },
   {
-    title: "Vector Design [D]",
+    title: "Vector Design [D]", i18n: "searchVectorDesign",
     url: "vector-design.html"
   },
 
   {
-    title: "Personal Portfolio [D]",
+    title: "Personal Portfolio [D]", i18n: "searchPersonalPortfolio",
     url: "featured-work/gd-personal-portfolio.html"
   },
 
   {
-    title: "Event Promotion [P,D]",
+    title: "Event Promotion [P,D]", i18n: "searchEventPromotion",
     url: "event-promotion.html"
   },
   {
-    title: "Na Skle Maľované [P,D]",
+    title: "Na Skle Maľované [P,D]", i18n: "searchNaSkleMaOvan",
     url: "featured-work/ep-na-skle-malovane.html"
   },
 	
 	  {
-    title: "Samsung Solve for Tomorrow [D]",
+    title: "Samsung Solve for Tomorrow [D]", i18n: "searchSamsungSolveForTomorrow",
     url: "featured-work/ep-gd-ssft.html"
   },
 	
 	{
-    title: "Wedding Invitation [D]",
+    title: "Wedding Invitation [D]", i18n: "searchWeddingInvitation",
     url: "featured-work/gd-wedding-invitation.html"
   },
 	
 		{
-    title: "Stredneba Records [D]",
+    title: "Stredneba Records [D]", i18n: "searchStrednebaRecords",
     url: "featured-work/gd-stredneba-records.html"
   },
 	
   {
-    title: "Animated Birthday Invitation [D]",
+    title: "Animated Birthday Invitation [D]", i18n: "searchAnimatedBirthdayInvitation",
     url: "featured-work/gd-invitation.html"
   },
 	
 	 {
-    title: "Christmas Campaign [D]",
+    title: "Christmas Campaign [D]", i18n: "searchChristmasCampaign",
     url: "featured-work/gd-christmas-campaign.html"
   },
 
 
   {
-    title: "Contents [O]",
+    title: "Contents [O]", i18n: "searchContents",
     url: "legend.html"
   },
   {
-    title: "Theatre Compositions [M,S]",
+    title: "Theatre Compositions [M,S]", i18n: "searchTheatreCompositions",
     url: "theatre-compositions.html"
   },
   {
-    title: "Home [O]",
+    title: "Home [O]", i18n: "searchHome",
     url: "index.html"
   },
   {
-    title: "About me [O]",
+    title: "About me [O]", i18n: "searchAboutMe",
     url: "aboutme.html"
   }
 
@@ -282,9 +284,12 @@ const pages = [
 
 if (searchInput && searchResults) {
 
-  searchInput.addEventListener("input", () => {
+  function renderSearchResults() {
 
-    const value = searchInput.value.toLowerCase().trim();
+    const normalizeSearch = text => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+    const value = normalizeSearch(searchInput.value);
+    const language = document.documentElement.lang || "en";
+    const titleFor = page => translations[language]?.[page.i18n] || page.title;
 
     searchResults.innerHTML = "";
 
@@ -302,7 +307,7 @@ if (searchInput && searchResults) {
     }
 
     const matches = pages.filter(page =>
-      page.title.toLowerCase().includes(value)
+      [page.title, titleFor(page), translations.sk[page.i18n]].some(title => title && normalizeSearch(title).includes(value))
     );
 
     matches.forEach(page => {
@@ -310,14 +315,17 @@ if (searchInput && searchResults) {
       const link = document.createElement("a");
 
       link.className = "search-result";
-      link.href = page.url;
-      link.textContent = page.title;
+      link.href = new URL(page.url, new URL("../", portfolioScriptURL)).href;
+      link.textContent = titleFor(page);
 
       searchResults.appendChild(link);
 
     });
 
-  });
+  }
+
+  searchInput.addEventListener("input", renderSearchResults);
+  document.addEventListener("portfolio-language-change", renderSearchResults);
 
 }
 
@@ -393,7 +401,7 @@ document.querySelectorAll(".video-item").forEach(video => {
     video.innerHTML = `
       <iframe
         src="https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0"
-        title="YouTube video"
+        title="${document.documentElement.lang === "sk" ? "Video na YouTube" : "YouTube video"}"
         allow="autoplay; encrypted-media; picture-in-picture"
         allowfullscreen>
       </iframe>
@@ -446,7 +454,7 @@ if (audio && playButton) {
         '<path d="M7 5H10V19H7Z M14 5H17V19H14Z" fill="currentColor"/>';
     }
 
-    playButton.setAttribute("aria-label", "Pause");
+    playButton.setAttribute("aria-label", document.documentElement.lang === "sk" ? "Pozastaviť" : "Pause");
 
   });
 
@@ -458,7 +466,7 @@ if (audio && playButton) {
         '<path d="M8 5L19 12L8 19V5Z" fill="currentColor"/>';
     }
 
-    playButton.setAttribute("aria-label", "Play");
+    playButton.setAttribute("aria-label", document.documentElement.lang === "sk" ? "Prehrať" : "Play");
 
   });
 
