@@ -1298,3 +1298,495 @@ button, input, textarea {
     display: none !important;
   }
 }
+
+/* =========================================================
+   TABLET AND MOBILE SPACING REFINEMENT
+   Complements the desktop refinements in style.css.
+   Preserves existing grid breakpoints, visual treatments and interactions.
+========================================================= */
+@media (max-width: 1000px) {
+  /* Natural endings for prose; balanced short headings and descriptions. */
+  :where(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  :where(p, li, figcaption, .credit-names) {
+    text-wrap: pretty;
+  }
+  .hero-title h1, .about-hero h1, .raster-title h1 {
+    text-wrap: wrap;
+  }
+  .project-description h1 {
+    text-wrap: pretty;
+  }
+  .hero-info p, .section-header p, .milestones-sub,
+  .improvement-header > p, .work-info p {
+    text-wrap: balance;
+  }
+
+  /* Homepage: preserve hero placement below the fixed navigation. */
+  .hero {
+    gap: var(--space-5);
+    margin-bottom: var(--space-8);
+  }
+  .open-to-work {
+    margin-bottom: 20px;
+  }
+  .hero-tags, .hero-info {
+    margin-top: var(--space-5);
+  }
+  .hero-info {
+    gap: var(--space-4);
+  }
+  .hero-info a {
+    margin-top: var(--space-3);
+  }
+
+  /* Section headings, summaries and cards. */
+  .sheet > .featured-work {
+    margin-top: 72px;
+  }
+  .section-header, .milestones-header {
+    margin-bottom: var(--space-6);
+  }
+  .section-header p, .milestones-sub {
+    margin-top: var(--space-2);
+    max-width: min(100%, 65ch);
+  }
+  .improvement {
+    margin-top: 72px;
+    margin-bottom: var(--space-7);
+  }
+  .improvement-header {
+    gap: var(--space-3);
+    margin-bottom: var(--space-6);
+  }
+  .improvement-header > p {
+    margin-top: 0;
+  }
+  .work-grid, .work-grid-newest {
+    row-gap: var(--space-7);
+  }
+  .work-info {
+    margin-top: 0;
+    padding-top: var(--space-3);
+  }
+  .work-description {
+    gap: var(--space-2);
+  }
+  .work-info span {
+    letter-spacing: .04em;
+    word-break: normal;
+    overflow-wrap: break-word;
+    margin-top: 0;
+    text-wrap: wrap;
+  }
+
+  /* Keep the divider rhythm instead of adding a second gap after each line. */
+  .sheet > hr + .featured-work,
+  .sheet > hr + .milestones,
+  .sheet > hr + .improvement {
+    margin-top: 0;
+  }
+
+  /* Intro cards: compact internally, separated as independent units. */
+  .start {
+    margin-top: var(--space-7);
+    gap: var(--space-6);
+  }
+  .intro-start {
+    padding: var(--space-5);
+    gap: var(--space-5);
+    margin: var(--space-5) auto var(--space-3);
+  }
+  .start .intro-start {
+    margin: 0;
+  }
+  .intro {
+    padding: var(--space-6);
+    gap: var(--space-5);
+    margin-top: var(--space-7);
+  }
+  .intro-start h2, .intro h2, .contact-cta h2 {
+    margin-bottom: var(--space-3);
+  }
+  .intro-start-text, .intro-text {
+    margin-bottom: var(--space-4);
+  }
+
+  /* Recognition and testimonials remain distinct, without empty card space. */
+  .milestone-card, .reference-card {
+    padding: var(--space-5);
+    min-height: auto;
+  }
+  .card-icon {
+    margin-bottom: var(--space-4);
+  }
+  .milestone-card h3 {
+    margin-bottom: var(--space-3);
+  }
+  .reference-header {
+    margin-bottom: var(--space-4);
+  }
+  .references-grid {
+    gap: var(--space-5);
+  }
+
+  /* Case-study facts and their supporting narrative. */
+  .work-hero {
+    margin-bottom: var(--space-7);
+  }
+  .project-intro {
+    gap: var(--space-7);
+    margin-bottom: var(--space-7);
+  }
+  .project-meta h2 {
+    margin-bottom: var(--space-4);
+  }
+  .meta-block {
+    padding-block: var(--space-3);
+  }
+  .meta-block span {
+    margin-bottom: var(--space-1);
+  }
+  .project-details {
+    gap: var(--space-6);
+  }
+  .details-title h2 {
+    margin-top: var(--space-2);
+  }
+  .details-content li {
+    margin-bottom: var(--space-3);
+  }
+  .work-page > hr {
+    margin-block: var(--space-8);
+  }
+
+  /* About and resume: bring each heading closer to its copy. */
+  .about-hero {
+    margin-bottom: var(--space-8);
+  }
+  .about-hero h1 {
+    margin-bottom: var(--space-5);
+  }
+  .about-grid {
+    gap: var(--space-7);
+  }
+  .about-card {
+    padding-top: var(--space-4);
+  }
+  .about-card h2 {
+    margin-bottom: var(--space-3);
+  }
+  .about-page {
+    padding-bottom: var(--space-8);
+  }
+  .resume-hero {
+    gap: var(--space-7);
+    margin-bottom: var(--space-7);
+  }
+  .resume-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+  .resume-summary {
+    margin-bottom: var(--space-4);
+  }
+  .resume-highlights {
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-7);
+  }
+  .resume-highlight span {
+    margin-bottom: var(--space-2);
+  }
+  .resume-grid {
+    gap: var(--space-7);
+  }
+  .resume-section {
+    margin-bottom: var(--space-7);
+  }
+  .section-label {
+    margin-bottom: var(--space-2);
+  }
+  .resume-item {
+    padding-block: var(--space-4);
+  }
+  .resume-item:first-of-type {
+    padding-top: 0;
+  }
+  .item-head {
+    margin-bottom: var(--space-2);
+  }
+  .item-head h3 {
+    margin-bottom: var(--space-1);
+  }
+  .resume-item li {
+    margin-bottom: var(--space-2);
+  }
+
+  /* Gallery captions, skills and collaboration logos. */
+  .raster-header {
+    margin-bottom: var(--space-5);
+  }
+  .raster-item figcaption {
+    margin-top: var(--space-2);
+  }
+  .project figcaption {
+    margin-top: var(--space-3);
+  }
+  .raster-footer {
+    margin-top: var(--space-8);
+  }
+  .youtube-card h2 {
+    margin-bottom: var(--space-2);
+  }
+  .skill {
+    padding-block: var(--space-4);
+  }
+  .skill-name {
+    margin-bottom: var(--space-3);
+  }
+  .collaborations {
+    padding-block: var(--space-8);
+  }
+
+  /* Tablet footer: let the bilingual headline use the entire contact width.
+     Keep its explicit HTML line break and prevent splitting words/punctuation. */
+  .site-footer {
+    margin-top: var(--space-7);
+    padding-top: 72px;
+  }
+  .footer-top {
+    gap: var(--space-6) var(--space-5);
+    padding-bottom: var(--space-7);
+  }
+  .footer-contact h2 {
+    margin-bottom: var(--space-4);
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    text-wrap: balance;
+  }
+  .footer-contact p {
+    width: min(100%, 560px);
+    margin-bottom: var(--space-5);
+  }
+  .footer-column {
+    gap: var(--space-2);
+  }
+  .footer-column h3 {
+    margin-bottom: var(--space-1);
+  }
+}
+
+/* Stacked intro cards on smaller tablets and phones. */
+@media (max-width: 800px) {
+  .intro-image {
+    margin-bottom: 0;
+  }
+  .improvement-header > p {
+    max-width: min(100%, 65ch);
+  }
+  .raster-header {
+    gap: var(--space-3);
+  }
+  .raster-gallery {
+    gap: var(--space-6);
+  }
+}
+@media (max-width: 768px) {
+  .intro-button {
+    margin-top: 0;
+  }
+  .intro-button + .intro-button {
+    margin-top: var(--space-2);
+  }
+  .software-grid span {
+    padding: clamp(12px, 4vw, 20px);
+  }
+  .collaborations h2 {
+    margin-bottom: var(--space-5);
+  }
+  .collaborations-logos {
+    column-gap: var(--space-5);
+    row-gap: var(--space-5);
+  }
+}
+
+/* Phones: keep text groups compact but separate whole sections clearly. */
+@media (max-width: 600px) {
+  .hero {
+    margin-bottom: var(--space-7);
+  }
+  .hero-tags, .hero-info {
+    margin-top: var(--space-4);
+  }
+  .hero-info {
+    gap: var(--space-3);
+  }
+  .hero-info a {
+    margin-top: var(--space-2);
+  }
+  .section-header, .milestones-header {
+    margin-bottom: var(--space-5);
+  }
+  .sheet > .featured-work {
+    margin-top: var(--space-8);
+  }
+  .start {
+    margin-top: var(--space-6);
+    gap: var(--space-6);
+  }
+  .featured-work, .milestones {
+    margin-top: var(--space-8);
+  }
+  .milestones {
+    margin-bottom: var(--space-7);
+  }
+  .improvement {
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-7);
+  }
+  .improvement-header {
+    margin-bottom: var(--space-5);
+  }
+  .work-grid, .work-grid-newest {
+    row-gap: 40px;
+  }
+  .work-info {
+    padding-top: var(--space-2);
+  }
+  .work-description {
+    gap: 6px;
+  }
+  .intro-start, .intro, .contact-cta {
+    padding: 20px;
+    gap: var(--space-4);
+  }
+  .intro, .contact-cta {
+    margin-top: var(--space-7);
+  }
+  .intro-start h2, .intro h2, .contact-cta h2 {
+    margin-bottom: var(--space-2);
+  }
+  .milestones-grid {
+    gap: var(--space-4);
+  }
+  .milestone-card, .reference-card {
+    padding: 20px;
+  }
+  .milestone-card h3 {
+    margin-bottom: var(--space-2);
+  }
+  .reference-header {
+    margin-bottom: var(--space-3);
+  }
+  .work-hero {
+    margin-bottom: 40px;
+  }
+  .project-intro {
+    gap: var(--space-6);
+    margin-bottom: var(--space-7);
+  }
+  .project-meta h2 {
+    margin-bottom: var(--space-3);
+  }
+  .project-details {
+    gap: var(--space-5);
+  }
+  .work-page > hr {
+    margin-block: 56px;
+  }
+  .about-hero {
+    margin-bottom: var(--space-7);
+  }
+  .about-hero h1 {
+    margin-bottom: var(--space-4);
+  }
+  .about-grid {
+    gap: 40px;
+  }
+  .about-card h2 {
+    margin-bottom: var(--space-2);
+  }
+  .about-page {
+    padding-bottom: var(--space-7);
+  }
+  .resume-hero {
+    gap: var(--space-6);
+    margin-bottom: 40px;
+  }
+  .resume-highlights {
+    margin-bottom: var(--space-7);
+  }
+  .resume-section {
+    margin-bottom: 40px;
+  }
+  .resume-grid {
+    gap: 40px;
+  }
+  .item-head {
+    gap: var(--space-1);
+  }
+  .raster-gallery {
+    gap: var(--space-6);
+  }
+  .raster-footer {
+    margin-top: var(--space-7);
+  }
+  .collaborations {
+    padding-block: var(--space-7);
+  }
+
+  /* Bilingual footer CTA.
+     At typical phone widths both authored lines fit without breaking
+     the final word or question mark. The display-size exception is fluid
+     solely to maintain the footer's original expressive appearance. */
+  .site-footer {
+    margin-top: var(--space-7);
+    padding-top: var(--space-7);
+  }
+  .footer-top {
+    gap: var(--space-5);
+    padding: 0 var(--space-4) var(--space-6);
+  }
+  .footer-contact {
+    margin-bottom: 0;
+  }
+  .footer-contact h2 {
+    font-size: clamp(var(--font-heading), 8vw, var(--font-page));
+    line-height: .96;
+    letter-spacing: -.045em;
+    margin-bottom: var(--space-3);
+  }
+  .footer-contact p {
+    margin-bottom: var(--space-4);
+  }
+  .footer-column {
+    padding-top: 0;
+  }
+  /* The wordmark keeps its original size/opacity, but no longer
+     moves upwards into the last footer links as space gets tighter. */
+  .footer-big-type {
+    margin-top: 0;
+  }
+}
+
+/* Narrow phones and foldables receive only additional space savings. */
+@media (max-width: 400px) {
+  .intro-start, .intro, .contact-cta,
+  .milestone-card, .reference-card {
+    padding: var(--space-4);
+  }
+  .footer-top {
+    padding-inline: var(--space-3);
+  }
+  .collaborations-logos {
+    column-gap: var(--space-4);
+    row-gap: var(--space-4);
+  }
+}
+@media (max-width: 350px) {
+  .footer-contact h2 {
+    font-size: clamp(var(--font-section), 9.2vw, var(--font-heading));
+  }
+}
+

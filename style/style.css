@@ -13,6 +13,15 @@
   --font-section: 24px;
   --font-heading: 32px;
   --font-page: 48px;
+  /* Shared spacing scale for related content and section rhythm. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
 }
 
 * {
@@ -398,7 +407,7 @@ body.menu-open {
   font-size: var(--font-note);
   line-height: 1.5;
   color: blue;
-  opacity: .80;
+  opacity: .9;
 }
 .reference-card p {
   font-size: var(--font-description);
@@ -958,7 +967,7 @@ body.menu-open nav, body.search-open nav {
 .meta-block span {
   display: block;
   font-size: var(--font-note);
-  opacity: .80;
+  opacity: .9;
   margin-bottom: 8px;
 }
 .meta-block p {
@@ -1083,7 +1092,7 @@ hr {
 }
 .details-title span {
   font-size: var(--font-note);
-  opacity: .80;
+  opacity: .9;
 }
 .details-title h2 {
   margin-top: 10px;
@@ -1219,13 +1228,14 @@ hr {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
+  border: none;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
             0 1px 2px rgba(0, 0, 0, 0.03);
   color: blue;
   margin: 0 20px 0 0;
   text-decoration: none;
   padding: 14px 18px;
-  border-radius: 12px;
+  border-radius: 99px;
   transition: .3s;
 }
 .intro-button:hover {
@@ -1578,7 +1588,7 @@ hr {
 .resume-kicker {
   font-size: var(--font-caption);
   : 3px;
-  opacity: .80;
+  opacity: .9;
   margin-bottom: 18px;
 }
 .resume-hero h1 {
@@ -1625,7 +1635,7 @@ hr {
   display: block;
   font-size: var(--font-note);
   : 2px;
-  opacity: .80;
+  opacity: .9;
   margin-bottom: 14px;
 }
 .resume-highlight strong {
@@ -1644,7 +1654,7 @@ hr {
 }
 .section-label {
   font-size: var(--font-note);
-  opacity: .80;
+  opacity: .9;
   margin-bottom: 18px;
 }
 .section-copy {
@@ -1909,7 +1919,7 @@ hr {
 }
 .about-kicker {
   font-size: var(--font-note);
-  opacity: .80;
+  opacity: .9;
   margin-bottom: 25px;
 }
 .about-hero h1 {
@@ -1925,12 +1935,11 @@ hr {
 }
 .about-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(1, minmax(0, 1fr));
   gap: 70px 80px;
   width: 100%;
 }
 .about-card {
-  border-top: 1px solid rgba(0, 0, 255, .2);
   padding-top: 25px;
   max-width: 700px;
 }
@@ -2021,7 +2030,7 @@ hr {
   font-size: var(--font-caption);
 }
 .raster-item figcaption span:last-child {
-  opacity: .80;
+  opacity: .9;
   white-space: nowrap;
 }
 .raster-large {
@@ -2160,7 +2169,7 @@ hr {
 .youtube-card p {
   font-size: var(--font-body);
   line-height: 1.5;
-  opacity: .80;
+  opacity: .9;
 }
 .youtube-arrow {
   position: absolute;
@@ -2214,7 +2223,7 @@ hr {
 }
 .skill-name span:last-child {
   font-size: var(--font-note);
-  opacity: .80;
+  opacity: .9;
 }
 .skill-level {
   display: flex;
@@ -2398,3 +2407,243 @@ body.menu-open .page-backdrop, body.search-open .page-backdrop {
     display: none !important;
   }
 }
+
+/* =========================================================
+   DESKTOP SPACING REFINEMENT
+   Keeps the editorial layout and large display typography.
+   Scoped to desktop; tablet and phone spacing stay unchanged.
+========================================================= */
+@media (min-width: 1001px) {
+  /* Balanced short headlines and natural paragraph endings.
+     Keep explicit display line breaks, URLs and single-line controls. */
+  :where(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  :where(p, li, figcaption, .credit-names) {
+    text-wrap: pretty;
+  }
+  .hero-title h1, .about-hero h1, .raster-title h1 {
+    text-wrap: wrap;
+  }
+  .project-description h1 {
+    text-wrap: pretty;
+  }
+  .hero-info p, .section-header p, .milestones-sub,
+  .improvement-header > p {
+    text-wrap: balance;
+  }
+
+  /* Homepage — retain the hero's scale and its spacious composition. */
+  .hero-tags, .hero-info {
+    margin-top: var(--space-5);
+  }
+  .hero-info {
+    gap: var(--space-5);
+  }
+
+  /* Section headings and summaries belong to the same visual group. */
+  .section-header, .milestones-header {
+    margin-bottom: var(--space-6);
+  }
+  .section-header p, .milestones-sub {
+    margin-top: var(--space-3);
+    max-width: min(100%, 65ch);
+  }
+  .section-header p {
+    margin-bottom: 0;
+  }
+  .improvement {
+    margin-top: 72px;
+    margin-bottom: var(--space-7);
+  }
+  .improvement-header {
+    gap: var(--space-5);
+    margin-bottom: var(--space-6);
+  }
+  .improvement-header > p {
+    margin-top: 0;
+  }
+
+  /* Project thumbnails, captions, and metadata. */
+  .work-info {
+    margin-top: 0;
+    padding-top: var(--space-3);
+  }
+  .work-description {
+    gap: var(--space-2);
+  }
+  .work-info span {
+    margin-top: 0;
+    text-wrap: pretty;
+  }
+  .work-grid, .work-grid-newest {
+    row-gap: var(--space-6);
+  }
+
+  /* Introductory cards — smaller internal gaps, not smaller text. */
+  .intro-start, .intro {
+    gap: var(--space-6);
+    padding: clamp(32px, 3.5vw, 48px);
+    margin-top: var(--space-6);
+  }
+  .intro-start h2, .intro h2 {
+    margin-bottom: var(--space-3);
+  }
+  .intro-start-text, .intro-text {
+    margin-bottom: var(--space-5);
+  }
+
+  /* Recognition and reference cards. */
+  .milestone-card, .reference-card {
+    padding: var(--space-6);
+  }
+  .card-icon {
+    margin-bottom: var(--space-5);
+  }
+  .milestone-card h3 {
+    margin-bottom: var(--space-3);
+  }
+  .references-grid {
+    gap: var(--space-7);
+  }
+  .reference-header {
+    margin-bottom: var(--space-4);
+  }
+
+  /* Case studies — connect project titles, facts and supporting text. */
+  .work-hero {
+    margin-bottom: var(--space-7);
+  }
+  .project-intro {
+    gap: clamp(48px, 5vw, 80px);
+    margin-bottom: 56px;
+  }
+  .project-meta h2 {
+    margin-bottom: var(--space-5);
+  }
+  .meta-block {
+    padding-block: var(--space-3);
+  }
+  .meta-block span {
+    margin-bottom: var(--space-2);
+  }
+  .project-details {
+    gap: var(--space-7);
+  }
+  .details-title h2 {
+    margin-top: var(--space-2);
+  }
+  .details-content li {
+    margin-bottom: var(--space-3);
+  }
+  .work-page > hr {
+    margin-block: var(--space-8);
+  }
+
+  /* About — keep the intentionally oversized name, tighten its text groups. */
+  .about-hero {
+    margin-bottom: var(--space-8);
+  }
+  .about-hero h1 {
+    margin-bottom: var(--space-5);
+  }
+  .about-grid {
+    gap: var(--space-7) var(--space-8);
+  }
+  .about-card {
+    padding-top: 20px;
+  }
+  .about-card h2 {
+    margin-bottom: var(--space-3);
+  }
+
+  /* Resume — keep clear separation between positions and their details. */
+  .resume-hero {
+    gap: var(--space-7);
+    margin-bottom: var(--space-7);
+  }
+  .resume-hero h1 {
+    margin-bottom: var(--space-3);
+  }
+  .resume-summary {
+    margin-bottom: 20px;
+  }
+  .resume-highlights {
+    margin-top: var(--space-5);
+    margin-bottom: 56px;
+  }
+  .resume-highlight span {
+    margin-bottom: var(--space-2);
+  }
+  .resume-grid {
+    gap: var(--space-8);
+  }
+  .resume-section {
+    margin-bottom: 40px;
+  }
+  .section-label {
+    margin-bottom: var(--space-3);
+  }
+  .resume-item {
+    padding-block: var(--space-4);
+  }
+  .resume-item:first-of-type {
+    padding-top: 0;
+  }
+  .item-head {
+    margin-bottom: var(--space-2);
+  }
+  .item-head h3 {
+    margin-bottom: var(--space-1);
+  }
+  .resume-item li {
+    margin-bottom: var(--space-2);
+  }
+
+  /* Galleries, audio/video captions and skills. */
+  .raster-header {
+    margin-bottom: var(--space-6);
+  }
+  .raster-item figcaption {
+    margin-top: var(--space-3);
+  }
+  .project figcaption {
+    margin-top: var(--space-3);
+  }
+  .youtube-card h2 {
+    margin-bottom: var(--space-2);
+  }
+  .skill {
+    padding-block: 20px;
+  }
+  .skill-name {
+    margin-bottom: var(--space-3);
+  }
+  .collaborations {
+    padding-block: clamp(64px, 6vw, 100px);
+  }
+
+  /* Footer — preserve the four columns and decorative wordmark,
+     but give the bilingual CTA enough width to avoid forced fragments. */
+  .footer-top {
+    gap: clamp(24px, 3.2vw, 56px);
+    padding-bottom: 80px;
+  }
+  .footer-contact h2 {
+    margin-bottom: var(--space-4);
+    overflow-wrap: normal;
+    word-break: normal;
+    text-wrap: balance;
+  }
+  .footer-contact p {
+    width: min(100%, 560px);
+    margin-bottom: var(--space-5);
+  }
+  .footer-column {
+    gap: var(--space-2);
+  }
+  .footer-column h3 {
+    margin-bottom: var(--space-1);
+  }
+}
+
