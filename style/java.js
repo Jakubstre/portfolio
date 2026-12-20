@@ -233,6 +233,22 @@ const pages = [
     title: "Na Skle Maľované [P,D]",
     url: "featured-work/ep-na-skle-malovane.html"
   },
+	
+	  {
+    title: "Samsung Solve for Tomorrow [D]",
+    url: "featured-work/ep-gd-ssft.html"
+  },
+	
+	{
+    title: "Wedding Invitation [D]",
+    url: "featured-work/gd-wedding-invitation.html"
+  },
+	
+		{
+    title: "Stredneba Records [D]",
+    url: "featured-work/gd-stredneba-records.html"
+  },
+	
   {
     title: "Animated Birthday Invitation [D]",
     url: "featured-work/gd-invitation.html"
