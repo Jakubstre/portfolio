@@ -78,39 +78,47 @@
   href="../style/responsive.css"
 >
 
-<link
-  rel="icon"
-  type="image/x-icon"
-  href="../images/Logo/favicon/favicon.png"
->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-
     {
       "@type": "Person",
       "@id": "https://jakubstre.github.io/portfolio/#person",
-
       "name": "Jakub Hudaček",
-
+      "alternateName": [
+        "Jakub Hudacek"
+      ],
       "url": "https://jakubstre.github.io/portfolio/",
-
       "image": "https://jakubstre.github.io/portfolio/images/Headshot/Jakub-Hudacek.jpg",
-
       "givenName": "Jakub",
-
       "familyName": "Hudaček",
-
       "jobTitle": [
         "Musician",
         "Composer",
         "Sound Engineer",
-        "Graphic Designer",
-        "Event Promoter"
+        "Graphic Designer"
       ],
-
+      "description": "Jakub Hudaček is a Slovak musician, composer, sound engineer and graphic designer working across independent music, songwriting, music production, theatre composition, sound design, visual identity, web design and event promotion.",
+      "nationality": {
+        "@type": "Country",
+        "name": "Slovakia"
+      },
+      "knowsAbout": [
+        "Music",
+        "Songwriting",
+        "Music Composition",
+        "Music Production",
+        "Theatre Composition",
+        "Sound Engineering",
+        "Sound Design",
+        "Graphic Design",
+        "Branding",
+        "Web Design",
+        "Visual Identity",
+        "Event Promotion",
+        "Independent Music"
+      ],
       "sameAs": [
         "https://www.instagram.com/_jacoobh_/",
         "https://www.facebook.com/jakub.hudacek.3",
@@ -120,86 +128,84 @@
         "https://musicbrainz.org/artist/3240e0b4-df92-4afa-9acd-2896cdecf1c6",
         "https://www.discogs.com/artist/17235127-Jakub-Hudaček",
         "https://genius.com/artists/Jakub-hudacek"
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://jakubstre.github.io/portfolio/#webpage"
+      }
     },
-
     {
       "@type": "WebSite",
       "@id": "https://jakubstre.github.io/portfolio/#website",
-
       "url": "https://jakubstre.github.io/portfolio/",
-
       "name": "Jakub Hudaček — Official Website",
-
-      "inLanguage": "en",
-
+      "description": "Official website and portfolio of Jakub Hudaček, a Slovak musician, composer, sound engineer and graphic designer.",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "author": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
-
       "creator": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
+      },
+      "publisher": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       }
     },
-
     {
       "@type": "WebPage",
       "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#webpage",
-
       "url": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html",
-
       "name": "Cigáni Idú Do Neba — Event Promotion by Jakub Hudaček",
-
-      "description": "Project page for Cigáni Idú Do Neba, a promotional campaign and graphic design project by Jakub Hudaček.",
-
+      "description": "Cigáni Idú Do Neba is a promotional campaign designed by Jakub Hudaček for a musical production, including visual identity, posters, digital graphics and event promotion.",
+      "image": "https://jakubstre.github.io/portfolio/images/FeaturedWork/CIDN-MOCK.jpg",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "isPartOf": {
         "@id": "https://jakubstre.github.io/portfolio/#website"
       },
-
+      "author": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
+      },
+      "publisher": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
+      },
       "about": {
         "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#project"
       },
-
       "mainEntity": {
         "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#project"
       },
-
-      "author": {
-        "@id": "https://jakubstre.github.io/portfolio/#person"
-      },
-
-      "inLanguage": "en"
+      "relatedLink": [
+        "https://www.facebook.com/profile.php?id=61581469199190"
+      ],
+      "breadcrumb": {
+        "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#breadcrumb"
+      }
     },
-
     {
       "@type": "CreativeWork",
       "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#project",
-
       "name": "Cigáni Idú Do Neba",
-
       "description": "A complete promotional campaign created for the musical production Cigáni Idú Do Neba, combining visual identity, digital promotion and marketing materials to build a cohesive public presence for the production.",
-
       "url": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html",
-
       "image": "https://jakubstre.github.io/portfolio/images/FeaturedWork/CIDN-MOCK.jpg",
-
       "dateCreated": "2026",
-
       "creator": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
-
       "author": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
-
       "genre": [
         "Graphic Design",
         "Event Promotion",
         "Visual Identity",
         "Promotional Design"
       ],
-
       "keywords": [
         "Cigáni Idú Do Neba",
         "Event Promotion",
@@ -210,16 +216,16 @@
         "Digital Promotion",
         "Marketing Materials"
       ],
-
       "isPartOf": {
-        "@id": "https://jakubstre.github.io/portfolio/event-promotion.html#work"
+        "@id": "https://jakubstre.github.io/portfolio/event-promotion.html#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#webpage"
       }
     },
-
     {
       "@type": "BreadcrumbList",
       "@id": "https://jakubstre.github.io/portfolio/featured-work/ep-cigani-idu-do-neba.html#breadcrumb",
-
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -241,11 +247,16 @@
         }
       ]
     }
-
   ]
 }
 </script>
 
+
+<link rel="icon" type="image/x-icon" href="../images/Logo/favicon_io/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/Logo/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/Logo/favicon_io/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../images/Logo/favicon_io/apple-touch-icon.png">
+<link rel="manifest" href="../images/Logo/favicon_io/site.webmanifest">
 </head>
 <body>
 	<div class="page-backdrop"></div>
@@ -254,7 +265,7 @@
     <nav>
       <div class="top">    <div class="left"> <a href="../index.html"> <img src="../images/Logo/JH-LOGO.png" alt="Jakub Hudaček - Logo" data-i18n-alt="jakubHudaEkLogo"> </a> </div>
         <div class="right">
-          <button class="search-icon desktop-search-btn" id="openSearchDesktop">
+          <button class="search-icon desktop-search-btn" id="openSearchDesktop" type="button" aria-label="Open search" data-i18n-aria-label="openSearchLabel" aria-controls="searchOverlay" aria-expanded="false">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
 	<path stroke="none" d="M0 0h24v24H0z" fill="none" />
 	<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
@@ -273,7 +284,7 @@
 </svg>
             </button>
           </div>
-          <span class="arrow" id="menuToggle">
+          <span class="arrow" id="menuToggle" role="button" tabindex="0" aria-label="Menu" data-i18n-aria-label="menuToggleLabel" aria-controls="menu" aria-expanded="false">
     <svg xmlns="http://www.w3.org/2000/svg"
          width="24"
          height="24"
@@ -310,7 +321,7 @@
           <div class="meta-block"> <span data-i18n="status">STATUS</span>
             <p data-i18n="completed"> Completed</p>
           </div>
-          <div class="meta-block"> <a href="https://www.facebook.com/profile.php?id=61581469199190" data-i18n="viewTheProject">  VIEW THE PROJECT </a> </div>
+          <div class="meta-block"> <a href="https://www.facebook.com/profile.php?id=61581469199190" data-i18n="viewTheProject">  View the project </a> </div>
         </aside>
         <div class="project-description">
           <h1 data-i18n="aCompletePromotionalCampaign"> A COMPLETE PROMOTIONAL CAMPAIGN CREATED FOR
@@ -389,7 +400,7 @@
 </div>
 <div id="menuImageLayer"> <img id="menuImageElement" src="../images/Legend/Menu/Untitled-2_0008_Layer-8.png" alt=""> </div>
 <div class="search-overlay" id="searchOverlay">
-  <button class="search-close" id="closeSearch">×</button>
+  <button class="search-close" id="closeSearch" type="button" aria-label="Close search" data-i18n-aria-label="closeSearch">×</button>
   <div class="search-box">
     <input
       type="text"
@@ -397,11 +408,11 @@
       placeholder="Search..."
       data-i18n-placeholder="searchPlaceholder"
       autocomplete="off"
-    >
+     aria-label="Search portfolio" data-i18n-aria-label="searchPortfolio">
     <div class="quick-links"> <br>
       <p data-i18n="quickLinks">Quick  Links</p>
       <a href="../design.html"> <span data-i18n="quickGraphicDesign">Graphic Design [D]</span> </a> <a href="tc-adults-are-definitely-very-weird.html"> <span data-i18n="quickAdults">Adults Are Definitely Very Weird [M,S]</span> </a> <a href="ep-cigani-idu-do-neba.html"> <span data-i18n="quickCigani">Cigáni Idú Do Neba [P,D]</span> </a> <a href="../resume.html"> <span data-i18n="quickResume">Resume [O]</span> </a> <a href="../contact.html"> <span data-i18n="quickContact">Contact [O]</span> </a> </div>
-    <div class="search-results" id="searchResults"></div>
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
   </div>
 </div>
 </body>

@@ -22,7 +22,6 @@
 <meta property="og:locale" content="en_US">
 <link rel="stylesheet" href="style/style.css">
 <link rel="stylesheet" href="style/responsive.css">
-<link rel="icon" type="image/x-icon" href="images/Logo/favicon/favicon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,7 +30,9 @@
       "@type": "Person",
       "@id": "https://jakubstre.github.io/portfolio/#person",
       "name": "Jakub Hudaček",
-      "alternateName": ["Jakub Hudacek"],
+      "alternateName": [
+        "Jakub Hudacek"
+      ],
       "url": "https://jakubstre.github.io/portfolio/",
       "image": "https://jakubstre.github.io/portfolio/images/Headshot/Jakub-Hudacek.jpg",
       "givenName": "Jakub",
@@ -82,7 +83,10 @@
       "url": "https://jakubstre.github.io/portfolio/",
       "name": "Jakub Hudaček — Official Website",
       "description": "Official website and portfolio of Jakub Hudaček, a Slovak musician, composer, sound engineer and graphic designer.",
-      "inLanguage": "en",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "author": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
@@ -98,25 +102,37 @@
       "@id": "https://jakubstre.github.io/portfolio/#webpage",
       "url": "https://jakubstre.github.io/portfolio/",
       "name": "Jakub Hudaček — Musician, Composer & Designer",
-      "description": "Official portfolio of Jakub Hudaček showcasing independent music, theatre compositions, sound engineering, graphic design, web design, visual identity and creative projects.",
+      "description": "Official website and portfolio of Jakub Hudaček, a Slovak musician, composer, sound engineer and graphic designer working across independent music, theatre composition, sound design, visual identity, web design and event promotion.",
       "image": "https://jakubstre.github.io/portfolio/images/Headshot/Jakub-Hudacek.jpg",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "isPartOf": {
         "@id": "https://jakubstre.github.io/portfolio/#website"
+      },
+      "author": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
+      },
+      "publisher": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
       },
       "about": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
       "mainEntity": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
-      },
-      "author": {
-        "@id": "https://jakubstre.github.io/portfolio/#person"
-      },
-      "inLanguage": "en"
+      }
     }
   ]
 }
 </script>
+
+<link rel="icon" type="image/x-icon" href="images/Logo/favicon_io/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="images/Logo/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/Logo/favicon_io/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/Logo/favicon_io/apple-touch-icon.png">
+<link rel="manifest" href="images/Logo/favicon_io/site.webmanifest">
 </head>
 <body>
 <div class="page-backdrop"></div>
@@ -131,7 +147,7 @@
       <div class="top">
         <div class="left"> <a href="index.html"> <img src="images/Logo/JH-LOGO.png" alt="Jakub Hudaček - Logo" data-i18n-alt="jakubHudaEkLogo"> </a> </div>
         <div class="right">
-          <button class="search-icon desktop-search-btn" id="openSearchDesktop">
+          <button class="search-icon desktop-search-btn" id="openSearchDesktop" type="button" aria-label="Open search" data-i18n-aria-label="openSearchLabel" aria-controls="searchOverlay" aria-expanded="false">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
             <path stroke="none" d="M0 0h24v24H0z" fill="none" />
             <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
@@ -150,7 +166,7 @@
             </svg>
             </button>
           </div>
-          <span class="arrow" id="menuToggle">
+          <span class="arrow" id="menuToggle" role="button" tabindex="0" aria-label="Menu" data-i18n-aria-label="menuToggleLabel" aria-controls="menu" aria-expanded="false">
           <svg xmlns="http://www.w3.org/2000/svg"
          width="24"
          height="24"
@@ -184,7 +200,7 @@
      data-preview="images/Legend/Menu/Untitled-2_0006_Layer-6.png"> <span data-i18n="theatreCompositionsIndex"> Theatre Compositions</span> </a> <a href="https://midheavenband.github.io"
      data-preview="images/Legend/Menu/Untitled-2_0007_Layer-7.png"> <span data-i18n="alternativeMusicIndex"> Alternative Music</span> </a> <a href="event-promotion.html"
      data-preview="images/Legend/Menu/Untitled-2_0005_Layer-5.png"> <span data-i18n="eventPromotionIndex"> Event Promotion</span> </a> </div>
-        <div class="cursor-preview" id="cursorPreview"> <img src="#" alt="Project preview" data-i18n-alt="projectPreview"> </div>
+        <div class="cursor-preview" id="cursorPreview"> <img src="images/Legend/Menu/Untitled-2_0008_Layer-8.png" alt="Project preview" data-i18n-alt="projectPreview"> </div>
       </div>
       <div class="hero-right"> <img
           src="images/Headshot/Jakub-Hudacek.jpg"
@@ -192,7 +208,7 @@
          data-i18n-alt="jakubHudaEkSlovak">
         <div class="hero-info">
           <p> <strong>Jakub Hudaček</strong> <span data-i18n="heroDescription"> is a Slovak musician, composer, sound engineer, producer and graphic designer creating independent music, original theatre compositions, sound design, visual identities, websites and promotional work. </span> </p>
-          <a href="index.html#01" data-i18n="featuredWorkLink">Case Studies</a> </div>
+          <a href="index.html#01" data-i18n="featuredWorkLink">Case studies</a> </div>
       </div>
     </section>
     <p class="designed reveal"> <span class="designed-by" data-i18n="designedBy">Designed by <img src="images/Headshot/Jakub-Hudacek.jpg" alt=""> <span>Jakub Hudaček</span> </span> </p>
@@ -208,7 +224,7 @@
             <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
             <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
           </svg>
-          <p data-i18n="continueReading">Continue Reading</p>
+          <p data-i18n="continueReading">Continue reading</p>
           </a> </div>
       </section>
       <section class="intro-start">
@@ -222,8 +238,8 @@
             <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
             <path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" />
           </svg>
-          <p data-i18n="viewResume">View the Resume</p>
-          </a> <a href="images/Headshot/JH_CV_EN%3ASK_AI_Generated_from_the_Resume_Page.pdf" class="intro-button" download>
+          <p data-i18n="viewResume">View the resume</p>
+          </a> <a href="images/Headshot/JH_CV_EN-SK_AI_Generated_from_the_Resume_Page.pdf" class="intro-button" download>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-eye-down">
             <path stroke="none" d="M0 0h24v24H0z" fill="none" />
             <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
@@ -231,7 +247,7 @@
             <path d="M19 16v6" />
             <path d="M22 19l-3 3l-3 -3" />
           </svg>
-          <p data-i18n="downloadResume" class="download">Download the Resume</p>
+          <p data-i18n="downloadResume" class="download">Download the resume</p>
           </a> </div>
       </section>
     </div>
@@ -494,9 +510,9 @@
       </a> </div>
   </div>
 </div>
-<div id="menuImageLayer"> <img id="menuImageElement" src="images/Legend/Menu/01_0005_Layer-7.png" alt=""> </div>
+<div id="menuImageLayer"> <img id="menuImageElement" src="images/Legend/Menu/Untitled-2_0008_Layer-8.png" alt=""> </div>
 <div class="search-overlay" id="searchOverlay">
-  <button class="search-close" id="closeSearch">×</button>
+  <button class="search-close" id="closeSearch" type="button" aria-label="Close search" data-i18n-aria-label="closeSearch">×</button>
   <div class="search-box">
     <input
       type="text"
@@ -504,11 +520,11 @@
       placeholder="Search..."
       data-i18n-placeholder="searchPlaceholder"
       autocomplete="off"
-    >
+     aria-label="Search portfolio" data-i18n-aria-label="searchPortfolio">
     <div class="quick-links"> <br>
       <p data-i18n="quickLinks">Quick Links</p>
       <a href="design.html"> <span data-i18n="quickGraphicDesign">Graphic Design [D]</span> </a> <a href="featured-work/tc-adults-are-definitely-very-weird.html"> <span data-i18n="quickAdults">Adults Are Definitely Very Weird [M,S]</span> </a> <a href="featured-work/ep-cigani-idu-do-neba.html"> <span data-i18n="quickCigani">Cigáni Idú Do Neba [P,D]</span> </a> <a href="resume.html"> <span data-i18n="quickResume">Resume [O]</span> </a> <a href="contact.html"> <span data-i18n="quickContact">Contact [O]</span> </a> </div>
-    <div class="search-results" id="searchResults"></div>
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
   </div>
 </div>
 <div class="translation-notice" id="translationNotice" role="status" aria-live="polite">

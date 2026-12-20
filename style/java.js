@@ -20,14 +20,23 @@ function initLoadingScreen() {
 
   if (!loader) return;
 
-  const hasLoaded = sessionStorage.getItem("indexLoaderShown");
+  let hasLoaded = false;
+  try {
+    hasLoaded = sessionStorage.getItem("indexLoaderShown");
+  } catch (error) {
+    // Storage restrictions must not stop page initialization.
+  }
 
   if (hasLoaded) {
     loader.remove();
     return;
   }
 
-  sessionStorage.setItem("indexLoaderShown", "true");
+  try {
+    sessionStorage.setItem("indexLoaderShown", "true");
+  } catch (error) {
+    // Continue with the existing loading animation.
+  }
 
   setTimeout(() => {
 
@@ -47,6 +56,7 @@ function closeMenu() {
   menu.classList.remove("active");
   body.classList.remove("menu-open");
   toggle.classList.remove("open");
+  toggle.setAttribute("aria-expanded", "false");
 
   const menuImageLayer = document.getElementById("menuImageLayer");
 
@@ -61,6 +71,7 @@ function closeSearchOverlay() {
   if (!searchOverlay) return;
 
   searchOverlay.classList.remove("active");
+  [openSearch, openSearchDesktop].forEach(button => button?.setAttribute("aria-expanded", "false"));
   body.classList.remove("search-open");
 
   if (searchInput) {
@@ -78,6 +89,7 @@ function openMenu() {
   menu.classList.add("active");
   body.classList.add("menu-open");
   toggle.classList.add("open");
+  toggle.setAttribute("aria-expanded", "true");
 }
 
 
@@ -105,6 +117,7 @@ function openSearchOverlay() {
   }
 
   searchOverlay.classList.add("active");
+  [openSearch, openSearchDesktop].forEach(button => button?.setAttribute("aria-expanded", "true"));
   body.classList.add("search-open");
 
   setTimeout(() => {
@@ -129,6 +142,14 @@ if (toggle && menu) {
 
   });
 
+  // Retain the original icon while enabling keyboard activation.
+  toggle.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggle.click();
+    }
+  });
+
 }
 
 if (openSearch) {
@@ -141,7 +162,10 @@ if (openSearchDesktop) {
 
 
 if (closeSearch) {
-  closeSearch.addEventListener("click", closeSearchOverlay);
+  closeSearch.addEventListener("click", () => {
+    closeSearchOverlay();
+    (openSearchDesktop || openSearch)?.focus();
+  });
 }
 
 
@@ -175,8 +199,12 @@ document.addEventListener("pointerdown", (e) => {
 document.addEventListener("keydown", (e) => {
 
   if (e.key === "Escape") {
+    const menuWasOpen = menu?.classList.contains("active");
+    const searchWasOpen = searchOverlay?.classList.contains("active");
     closeMenu();
     closeSearchOverlay();
+    if (menuWasOpen) toggle?.focus();
+    if (searchWasOpen) (openSearchDesktop || openSearch)?.focus();
   }
 
 });
@@ -206,7 +234,7 @@ const pages = [
     url: "design.html"
   },
   {
-    title: "Web Design [D]", i18n: "searchWebDesign",
+    title: "Web Design [D]", i18n: "searchWebDesign", aliases: ["UI/UX design", "UI/UX dizajn"],
     url: "web-design.html"
   },
   {
@@ -277,6 +305,26 @@ const pages = [
   {
     title: "About me [O]", i18n: "searchAboutMe",
     url: "aboutme.html"
+  },
+  {
+    title: "Databases [O]", i18n: "searchDatabases",
+    url: "databases.html"
+  },
+  {
+    title: "Cigáni idú do neba [P,D]", i18n: "searchCigani",
+    url: "featured-work/ep-cigani-idu-do-neba.html"
+  },
+  {
+    title: "Dolné Skaly information board [D]", i18n: "searchInformationBoard",
+    url: "featured-work/gd-information-board.html"
+  },
+  {
+    title: "Little Thomas [M,S,D]", i18n: "searchLittleThomas",
+    url: "featured-work/m-little-thomas.html"
+  },
+  {
+    title: "Detective [M,S]", i18n: "searchDetective",
+    url: "featured-work/tc-detective.html"
   }
 
 ];
@@ -307,8 +355,16 @@ if (searchInput && searchResults) {
     }
 
     const matches = pages.filter(page =>
-      [page.title, titleFor(page), translations.sk[page.i18n]].some(title => title && normalizeSearch(title).includes(value))
+      [page.title, titleFor(page), translations.sk[page.i18n], ...(page.aliases || [])].some(title => title && normalizeSearch(title).includes(value))
     );
+
+    if (matches.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "search-result";
+      empty.textContent = translations[language]?.noSearchResults || translations.en.noSearchResults;
+      searchResults.appendChild(empty);
+      return;
+    }
 
     matches.forEach(page => {
 
@@ -390,6 +446,18 @@ function initRevealAnimations() {
 }
 
 
+// Use local project artwork only if a remote thumbnail is unavailable.
+document.querySelectorAll("img[data-fallback-src]").forEach(img => {
+  function fallback() {
+    if (img.dataset.fallbackSrc) {
+      img.src = img.dataset.fallbackSrc;
+      img.removeAttribute("data-fallback-src");
+    }
+  }
+  img.addEventListener("error", fallback, { once: true });
+  if (img.complete && img.naturalWidth === 0) fallback();
+});
+
 document.querySelectorAll(".video-item").forEach(video => {
 
   video.addEventListener("click", () => {
@@ -439,7 +507,7 @@ if (audio && playButton) {
   playButton.addEventListener("click", () => {
 
     if (audio.paused) {
-      audio.play();
+      audio.play().catch(error => console.warn("Audio playback could not start:", error));
     } else {
       audio.pause();
     }
@@ -471,13 +539,15 @@ if (audio && playButton) {
   });
 
 
-  audio.addEventListener("loadedmetadata", () => {
-
+  function updateDuration() {
     if (duration) {
       duration.textContent = formatTime(audio.duration);
     }
+  }
 
-  });
+  audio.addEventListener("loadedmetadata", updateDuration);
+  audio.addEventListener("durationchange", updateDuration);
+  updateDuration();
 
 
   audio.addEventListener("timeupdate", () => {

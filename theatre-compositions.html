@@ -57,11 +57,6 @@
   content="en_US"
 >
 <link
-  rel="icon"
-  type="image/x-icon"
-  href="images/Logo/favicon/favicon.png"
->
-<link
   rel="stylesheet"
   href="style/style.css"
 >
@@ -73,11 +68,13 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-
     {
       "@type": "Person",
       "@id": "https://jakubstre.github.io/portfolio/#person",
       "name": "Jakub Hudaček",
+      "alternateName": [
+        "Jakub Hudacek"
+      ],
       "url": "https://jakubstre.github.io/portfolio/",
       "image": "https://jakubstre.github.io/portfolio/images/Headshot/Jakub-Hudacek.jpg",
       "givenName": "Jakub",
@@ -117,16 +114,21 @@
         "https://musicbrainz.org/artist/3240e0b4-df92-4afa-9acd-2896cdecf1c6",
         "https://www.discogs.com/artist/17235127-Jakub-Hudaček",
         "https://genius.com/artists/Jakub-hudacek"
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://jakubstre.github.io/portfolio/#webpage"
+      }
     },
-
     {
       "@type": "WebSite",
       "@id": "https://jakubstre.github.io/portfolio/#website",
       "url": "https://jakubstre.github.io/portfolio/",
       "name": "Jakub Hudaček — Official Website",
-      "description": "Official website and portfolio of Jakub Hudaček, Slovak musician, composer, sound engineer and graphic designer.",
-      "inLanguage": "en",
+      "description": "Official website and portfolio of Jakub Hudaček, a Slovak musician, composer, sound engineer and graphic designer.",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "author": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
@@ -137,28 +139,78 @@
         "@id": "https://jakubstre.github.io/portfolio/#person"
       }
     },
-
     {
       "@type": "CollectionPage",
       "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#webpage",
       "url": "https://jakubstre.github.io/portfolio/theatre-compositions.html",
-      "name": "Jakub Hudaček  Theatre Compositions",
-      "description": "Theatre compositions by Jakub Hudaček, featuring original music, sound design and sound engineering for theatre, dance, pantomime and multidisciplinary performances.",
+      "name": "Theatre Compositions — Jakub Hudaček | Theatre Soundtracks",
+      "description": "Theatre compositions by Jakub Hudaček, featuring original music, sound design and sound engineering for theatre, dance and multidisciplinary performances.",
+      "image": "https://jakubstre.github.io/portfolio/images/Chudaczek/Thumbnail.jpg",
+      "inLanguage": [
+        "en",
+        "sk"
+      ],
       "isPartOf": {
         "@id": "https://jakubstre.github.io/portfolio/#website"
+      },
+      "author": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
+      },
+      "publisher": {
+        "@id": "https://jakubstre.github.io/portfolio/#person"
       },
       "about": {
         "@id": "https://jakubstre.github.io/portfolio/#person"
       },
       "mainEntity": {
-        "@id": "https://jakubstre.github.io/portfolio/#person"
+        "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#portfolio"
       },
-      "author": {
-        "@id": "https://jakubstre.github.io/portfolio/#person"
-      },
-      "inLanguage": "en"
+      "breadcrumb": {
+        "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#breadcrumb"
+      }
     },
-
+    {
+      "@type": "ItemList",
+      "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#portfolio",
+      "name": "Selected theatre compositions",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://jakubstre.github.io/portfolio/featured-work/tc-detective.html#project",
+            "name": "Detective",
+            "url": "https://jakubstre.github.io/portfolio/featured-work/tc-detective.html"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://jakubstre.github.io/portfolio/featured-work/tc-adults-are-definitely-very-weird.html#project",
+            "name": "Adults Are Definitely Very Weird",
+            "url": "https://jakubstre.github.io/portfolio/featured-work/tc-adults-are-definitely-very-weird.html"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#chudaczek",
+            "name": "Chudacźek",
+            "description": "Original theatre music showcased in the theatre composition portfolio.",
+            "creator": {
+              "@id": "https://jakubstre.github.io/portfolio/#person"
+            },
+            "image": "https://jakubstre.github.io/portfolio/images/Work/CHUDACZEK-COVER.jpg"
+          }
+        }
+      ]
+    },
     {
       "@type": "BreadcrumbList",
       "@id": "https://jakubstre.github.io/portfolio/theatre-compositions.html#breadcrumb",
@@ -177,10 +229,15 @@
         }
       ]
     }
-
   ]
 }
 </script>
+
+<link rel="icon" type="image/x-icon" href="images/Logo/favicon_io/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="images/Logo/favicon_io/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/Logo/favicon_io/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/Logo/favicon_io/apple-touch-icon.png">
+<link rel="manifest" href="images/Logo/favicon_io/site.webmanifest">
 </head>
 <body>
 	<div class="page-backdrop"></div>
@@ -190,7 +247,7 @@
       <div class="top">
         <div class="left"> <a href="index.html"> <img src="images/Logo/JH-LOGO.png" alt="Jakub Hudaček - Logo" data-i18n-alt="jakubHudaEkLogo"> </a> </div>
         <div class="right">
-          <button class="search-icon desktop-search-btn" id="openSearchDesktop">
+          <button class="search-icon desktop-search-btn" id="openSearchDesktop" type="button" aria-label="Open search" data-i18n-aria-label="openSearchLabel" aria-controls="searchOverlay" aria-expanded="false">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
 	<path stroke="none" d="M0 0h24v24H0z" fill="none" />
 	<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
@@ -209,7 +266,7 @@
 </svg>
             </button>
           </div>
-          <span class="arrow" id="menuToggle">
+          <span class="arrow" id="menuToggle" role="button" tabindex="0" aria-label="Menu" data-i18n-aria-label="menuToggleLabel" aria-controls="menu" aria-expanded="false">
     <svg xmlns="http://www.w3.org/2000/svg"
          width="24"
          height="24"
@@ -332,9 +389,9 @@
       </a> </div>
   </div>
 </div>
-<div id="menuImageLayer"> <img id="menuImageElement" src="images/Legend/Menu/01_0005_Layer-7.png" alt=""> </div>
+<div id="menuImageLayer"> <img id="menuImageElement" src="images/Legend/Menu/Untitled-2_0008_Layer-8.png" alt=""> </div>
 <div class="search-overlay" id="searchOverlay">
-  <button class="search-close" id="closeSearch">×</button>
+  <button class="search-close" id="closeSearch" type="button" aria-label="Close search" data-i18n-aria-label="closeSearch">×</button>
   <div class="search-box">
     <input
       type="text"
@@ -342,11 +399,11 @@
       placeholder="Search..."
       data-i18n-placeholder="searchPlaceholder"
       autocomplete="off"
-    >
+     aria-label="Search portfolio" data-i18n-aria-label="searchPortfolio">
     <div class="quick-links"> <br>
       <p data-i18n="quickLinks">Quick  Links</p>
       <a href="design.html"> <span data-i18n="quickGraphicDesign">Graphic Design [D]</span> </a> <a href="featured-work/tc-adults-are-definitely-very-weird.html"> <span data-i18n="quickAdults">Adults Are Definitely Very Weird [M,S]</span> </a> <a href="featured-work/ep-cigani-idu-do-neba.html"> <span data-i18n="quickCigani">Cigáni Idú Do Neba [P,D]</span> </a> <a href="resume.html"> <span data-i18n="quickResume">Resume [O]</span> </a> <a href="contact.html"> <span data-i18n="quickContact">Contact [O]</span> </a> </div>
-    <div class="search-results" id="searchResults"></div>
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
   </div>
 </div>
 </body>
