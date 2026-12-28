@@ -1820,6 +1820,7 @@ hr {
   width: 100%;
   max-width: 700px;
   margin: 0 auto;
+	
   position: relative;
 }
 .search-close {
@@ -1842,7 +1843,7 @@ hr {
 #searchInput {
   width: 100%;
   box-sizing: border-box;
-  
+  border: none;
   border-radius: 0;
   outline: none;
   padding: 12px 0 18px;
