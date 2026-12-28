@@ -310,7 +310,8 @@ border: 1px solid rgba(0, 0, 0, .07);
   gap: 35px;
 }
 .milestone-card {
-  padding: 40px;border: 1px solid rgba(0, 0, 0, .07);
+  padding: 40px;
+	border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
   min-height: auto;
   display: flex;
@@ -323,7 +324,7 @@ border: 1px solid rgba(0, 0, 0, .07);
 .card-icon {
   width: 60px;
   height: 60px;
-  border: 1px solid rgba(0, 0, 255, .2);
+ border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 11px;
   display: flex;
   align-items: center;
@@ -2324,7 +2325,7 @@ hr {
   opacity: .9;
 }
 .footer-hello {
-  border: 0.5px solid white;
+  border: 1px solid grey;
   color: white;
 }
 
