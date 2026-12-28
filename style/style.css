@@ -107,8 +107,7 @@ body.menu-open {
 }
 .open-to-work {
   margin-bottom: 7%;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
   width: fit-content;
   text-align: center;
@@ -154,9 +153,7 @@ body.menu-open {
 }
 .hero-tags span {
   font-size: var(--font-body);
-  display: inline-block;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  display: inline-block;border: 1px solid rgba(0, 0, 0, .07);
   padding: 10px 18px;
   border-radius: 100px;
   transition: 0.3s;
@@ -191,9 +188,7 @@ body.menu-open {
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(2px) saturate(180%);
-  -webkit-backdrop-filter: blur(2px) saturate(180%);
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  -webkit-backdrop-filter: blur(2px) saturate(180%);border: 1px solid rgba(0, 0, 0, .07);
   transform: translateY(15px) scale(0.9);
   transition:
     opacity 0.3s ease, transform 0.4s cubic-bezier(.22, 1, .36, 1), visibility 0.3s;
@@ -228,9 +223,7 @@ body.menu-open {
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.68);
   backdrop-filter: blur(2px) saturate(180%);
-  -webkit-backdrop-filter: blur(2px) saturate(180%);
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  -webkit-backdrop-filter: blur(2px) saturate(180%);border: 1px solid rgba(0, 0, 0, .07);
   transition:
     opacity 0.25s ease, transform 0.35s cubic-bezier(.22, 1, .36, 1), visibility 0.25s ease;
   overflow: hidden;
@@ -268,7 +261,7 @@ body.menu-open {
   text-decoration: none;
    background: blue;
   color: white;
-  border: none;
+  
   padding: 10px 18px;
   border-radius: 99px;
   white-space: nowrap;
@@ -317,9 +310,7 @@ body.menu-open {
   gap: 35px;
 }
 .milestone-card {
-  padding: 40px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  padding: 40px;border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
   min-height: auto;
   display: flex;
@@ -367,9 +358,7 @@ body.menu-open {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 40px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  padding: 40px;border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
   min-height: 400px;
 }
@@ -666,7 +655,7 @@ body.menu-open {
   position: absolute;
   top: 12px;
   right: 16px;
-  border: none;
+  
   background: none;
   color: white;
   font-size: 20px;
@@ -679,7 +668,7 @@ body.menu-open {
   width: 23px;
   height: 23px;
   padding: 0;
-  border: none;
+  	border: none;
   background: transparent;
   color: blue;
   cursor: pointer;
@@ -802,6 +791,7 @@ body.menu-open nav, body.search-open nav {
 .search-icon {
   cursor: pointer;
   transition: transform 0.3s ease;
+	border: none;
 }
 .search-icon:hover {
   opacity: .9;
@@ -984,8 +974,8 @@ body.menu-open nav, body.search-open nav {
   max-width: 900px;
 }
 hr {
-  border: none;
-  border-top: 1px solid rgba(0, 0, 255, .15);
+  
+  border: 1px solid rgba(0, 0, 0, .07);
   margin: 90px 0;
 }
 .audio-player-section {
@@ -996,14 +986,14 @@ hr {
   display: flex;
   align-items: center;
   gap: 10px;
-  border: none;
+  
   border-radius: 10px;
 }
 .audio-play {
   width: 30px;
   height: 30px;
   flex-shrink: 0;
-  border: none;
+  
   border-radius: 99px;
   background: transparent;
   background: blue;
@@ -1053,7 +1043,7 @@ hr {
 #audioProgress::-moz-range-thumb {
   width: 10px;
   height: 10px;
-  border: none;
+  
   border-radius: 50%;
   background: blue;
   cursor: pointer;
@@ -1138,12 +1128,12 @@ hr {
   gap: 50px;
   color: blue;
   margin: 50px auto 20px;
-  padding: 70px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  padding: 40px;
+	border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
 }
 .intro-start-image {
+	
   flex: 0 0 300px;
 }
 .intro-start-image img {
@@ -1170,9 +1160,7 @@ hr {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  gap: 8px;border: 1px solid rgba(0, 0, 0, .07);
   color: blue;
   margin: 0 20px 0 0;
   text-decoration: none;
@@ -1191,9 +1179,7 @@ hr {
   width: 70%;
   color: blue;
   margin: 50px auto 20px;
-  padding: 70px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  padding: 70px;border: 1px solid rgba(0, 0, 0, .07);
   border-radius: 22px;
 }
 .intro-image {
@@ -1228,10 +1214,7 @@ hr {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  border: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  gap: 8px;border: 1px solid rgba(0, 0, 0, .07);
   color: blue;
   margin: 0 20px 0 0;
   text-decoration: none;
@@ -1273,9 +1256,7 @@ hr {
 }
 .project figcaption {
   margin-top: 18px;
-  border-radius: 22px;
-  border: none;box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  border-radius: 22px;border: 1px solid rgba(0, 0, 0, .07);
   padding: 22px;
 }
 .project h2 {
@@ -1790,7 +1771,7 @@ hr {
   padding: 0;
   margin: 0;
   background: none;
-  border: none;
+  
   cursor: pointer;
 }
 .search-icon {
@@ -1814,8 +1795,7 @@ hr {
   align-items: flex-start;
   background: white;
   backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06),
-            0 1px 2px rgba(0, 0, 0, 0.03);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);border: 1px solid rgba(0, 0, 0, .045);
   z-index: 2500;
   opacity: 0;
   visibility: hidden;
@@ -1846,7 +1826,7 @@ hr {
   position: absolute;
   top: 17px;
   right: 25px;
-  border: none;
+  
   background: transparent;
   color: blue;
   font-size: 27px;
@@ -1861,7 +1841,7 @@ hr {
 #searchInput {
   width: 100%;
   box-sizing: border-box;
-  border: none;
+  
   border-radius: 0;
   outline: none;
   padding: 12px 0 18px;
@@ -2344,9 +2324,12 @@ hr {
   opacity: .9;
 }
 .footer-hello {
-  background-color: #FFFFFF;
-  color: blue;
+  border: 0.5px solid white;
+  color: white;
 }
+
+
+
 .footer-column {
   display: flex;
   flex-direction: column;
